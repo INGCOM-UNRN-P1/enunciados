@@ -27,3 +27,19 @@ actualización no producen salida.
 
 Inicializá `bitmap_t` como `{NULL, 0, 0}` antes de la primera llamada a
 `bitmap_init`. Liberá un bitmap inicializado antes de volver a inicializarlo.
+
+```{dibu}
+:caption: `bitmap_t` con `total_bits = 9` (`num_bytes = 2`) tras `SET 0` y `SET 8`: el bit `i` se ubica en `bytes[i / 8]` con desplazamiento `1u << (i % 8)`, siendo el índice 0 el menos significativo de `bytes[0]`.
+- type: array
+  title: bytes[0] (bits 7..0) tras SET 0
+  values: [0, 0, 0, 0, 0, 0, 0, 1]
+  highlight: [7]
+  pointers:
+    - {index: 7, label: "bit 0"}
+- type: array
+  title: bytes[1] (bits 15..8) tras SET 8
+  values: [0, 0, 0, 0, 0, 0, 0, 1]
+  highlight: [7]
+  pointers:
+    - {index: 7, label: "bit 8"}
+```

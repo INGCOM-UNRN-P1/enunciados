@@ -15,3 +15,15 @@ unsigned char conceder(unsigned char permisos, unsigned char mascara);
 unsigned char revocar(unsigned char permisos, unsigned char mascara);
 int tiene_permisos(unsigned char permisos, unsigned char mascara);
 ```
+
+```{dibu}
+:caption: Disposición de bits en `unsigned char permisos` (MSB a la izquierda, LSB a la derecha) al hacer `conceder(1, ESCRITURA)`: se enciende el bit 1 (`|`) sin alterar los demás bits.
+type: array
+title: permisos = 0b00000011 (LECTURA | ESCRITURA = 3)
+values: [0, 0, 0, 0, 0, 0, 1, 1]
+highlight: [6, 7]
+pointers:
+  - {index: 5, label: "EJECUCION (bit 2)"}
+  - {index: 6, label: "ESCRITURA (bit 1)"}
+  - {index: 7, label: "LECTURA (bit 0)"}
+```
