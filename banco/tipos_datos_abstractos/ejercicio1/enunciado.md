@@ -23,6 +23,30 @@ En `fraccion.c`, una fracción válida debe cumplir siempre las siguientes condi
   - `double fraccion_a_real(const fraccion_t *f);`
   - `char *fraccion_a_cadena(const fraccion_t *f);` (debe liberarse con `free()`).
 
+```{dibu}
+:caption: Interfaz opaca del TAD `fraccion_t` y su representación interna normalizada: el signo queda en `numerador` y `denominador` siempre es positivo y coprimo con `|numerador|`.
+- type: adt
+  name: fraccion_t
+  operations: ["fraccion_crear", "fraccion_destruir", "fraccion_numerador", "fraccion_denominador", "fraccion_sumar", "fraccion_multiplicar", "fraccion_comparar", "fraccion_a_cadena"]
+- type: struct
+  name: struct fraccion (3/-4 normalizado)
+  fields:
+    - {name: numerador, type: int}
+    - {name: denominador, type: int}
+```
+
+```{dibu}
+:caption: Interfaz opaca del TAD `fraccion_t` y su representación interna normalizada: el signo queda en `numerador` y `denominador` siempre es positivo y coprimo con `|numerador|`.
+- type: adt
+  name: fraccion_t
+  operations: ["fraccion_crear", "fraccion_destruir", "fraccion_numerador", "fraccion_denominador", "fraccion_sumar", "fraccion_multiplicar", "fraccion_comparar", "fraccion_a_cadena"]
+- type: struct
+  name: struct fraccion (3/-4 normalizado)
+  fields:
+    - {name: numerador, type: int}
+    - {name: denominador, type: int}
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

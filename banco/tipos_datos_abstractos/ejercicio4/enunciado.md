@@ -17,6 +17,30 @@ Se desea modelar un Tipo de Dato Abstracto general de secuencia lineal de entero
 1. **Implementación sobre Arreglo Dinámico (`secuencia_arreglo.c`):** Almacena los datos en memoria contigua (`int *datos`, `size_t cantidad`, `size_t capacidad`). Invariante: `s != NULL && s->datos != NULL && s->capacidad > 0 && s->cantidad <= s->capacidad`.
 2. **Implementación sobre Lista Enlazada (`secuencia_lista.c`):** Almacena los datos mediante una cadena de nodos simples (`struct nodo { int valor; struct nodo *siguiente; }`). Invariante: `s != NULL && s->capacidad > 0 && s->cantidad <= s->capacidad` y la cantidad de nodos coincide con `s->cantidad`.
 
+```{dibu}
+:caption: Dos representaciones internas equivalentes para `[10, 20, 30]` con `capacidad = 4` bajo la misma interfaz `secuencia.h`: bloque contiguo (`secuencia_arreglo.c`) y nodos enlazados (`secuencia_lista.c`).
+- type: array
+  title: secuencia_arreglo.c (cantidad = 3, capacidad = 4)
+  values: [10, 20, 30]
+  capacity: 4
+- type: linked_list
+  variant: singly
+  title: secuencia_lista.c (cantidad = 3)
+  values: [10, 20, 30]
+```
+
+```{dibu}
+:caption: Dos representaciones internas equivalentes para `[10, 20, 30]` con `capacidad = 4` bajo la misma interfaz `secuencia.h`: bloque contiguo (`secuencia_arreglo.c`) y nodos enlazados (`secuencia_lista.c`).
+- type: array
+  title: secuencia_arreglo.c (cantidad = 3, capacidad = 4)
+  values: [10, 20, 30]
+  capacity: 4
+- type: linked_list
+  variant: singly
+  title: secuencia_lista.c (cantidad = 3)
+  values: [10, 20, 30]
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

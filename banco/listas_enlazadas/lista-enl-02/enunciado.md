@@ -1,5 +1,17 @@
 Invertir el encadenamiento de una lista simplemente enlazada modificando únicamente los punteros siguientes sin asignar memoria adicional.
 
+```{dibu}
+:caption: Inversión in-place de una lista simplemente enlazada: se reorientan los punteros `siguiente` de cada nodo sin reservar nuevos nodos ni copiar datos.
+- type: linked_list
+  variant: singly
+  title: Lista original
+  values: [1, 2, 3]
+- type: linked_list
+  variant: singly
+  title: Lista invertida
+  values: [3, 2, 1]
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

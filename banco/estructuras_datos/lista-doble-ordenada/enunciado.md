@@ -9,6 +9,13 @@ El programa principal debe procesar comandos desde la entrada estándar:
 - `DEL <valor>`: Elimina la primera ocurrencia del valor si existe en la lista y reacomoda los enlaces.
 - `EXIT`: Libera toda la memoria dinámica reservada y finaliza el programa.
 
+```{dibu}
+:caption: Estado de `lista_doble_t` tras `ADD 30`, `ADD 10`, `ADD 20`: `cabeza` apunta al menor (`10`), `cola` al mayor (`30`), y los enlaces `siguiente` y `anterior` permiten recorrerla en ambos sentidos (`PRINT_ASC` / `PRINT_DESC`).
+type: linked_list
+variant: doubly
+values: [10, 20, 30]
+```
+
 ---
 
 

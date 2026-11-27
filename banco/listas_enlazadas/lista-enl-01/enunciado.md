@@ -1,5 +1,17 @@
 Implementar la inserción de nodos al frente de una lista enlazada simple y el recorrido para mostrar sus elementos.
 
+```{dibu}
+:caption: Inserción al frente en lista simplemente enlazada: el nuevo nodo (`5`) apunta a la antigua cabeza (`10`) y pasa a ser la nueva `cabeza` en O(1).
+- type: linked_list
+  variant: singly
+  title: Antes
+  values: [10, 20, 30]
+- type: linked_list
+  variant: singly
+  title: Tras insertar 5 al frente
+  values: [5, 10, 20, 30]
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

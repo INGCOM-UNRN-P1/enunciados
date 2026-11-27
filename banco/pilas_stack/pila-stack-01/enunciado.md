@@ -1,5 +1,15 @@
 Implementar una pila de enteros con operaciones `push`, `pop`, `top` y verificación de `is_empty`.
 
+```{dibu}
+:caption: Comportamiento LIFO de `pila_t`: tras `PUSH(1)` y `PUSH(2)`, el tope es `2`; `POP()` extrae el `2` y deja `1` en el tope.
+- type: stack
+  title: Tras PUSH(1), PUSH(2)
+  values: [1, 2]
+- type: stack
+  title: Tras POP()
+  values: [1]
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

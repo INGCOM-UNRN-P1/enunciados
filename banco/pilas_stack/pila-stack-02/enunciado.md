@@ -1,5 +1,12 @@
 Verificar si una expresión que contiene `()`, `[]` y `{}` está correctamente balanceada utilizando una pila.
 
+```{dibu}
+:caption: Pila de caracteres al recorrer `"{[()]}"`: cada símbolo de apertura se apila y cada cierre debe coincidir (`coincide`) con el tope antes de desapilar.
+type: stack
+title: Pila tras leer "{[("
+values: ["{", "[", "("]
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

@@ -10,6 +10,19 @@ Comandos:
 - `SEARCH <valor>`: Imprime `ENCONTRADO` o `NO_ENCONTRADO`.
 - `EXIT`: Libera toda la memoria y finaliza.
 
+```{dibu}
+:caption: Ejemplo de Árbol Binario de Búsqueda (BST): cada nodo mantiene valores menores a su izquierda y mayores a su derecha, por lo que `INORDER` (`10 20 30 40 50`) los lista ordenados y `PREORDER` (`30 20 10 40 50`) visita primero la raíz.
+type: tree
+root:
+  value: 30
+  left:
+    value: 20
+    left: {value: 10}
+  right:
+    value: 40
+    right: {value: 50}
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

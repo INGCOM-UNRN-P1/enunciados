@@ -1,5 +1,16 @@
 Implementar una cola circular (Ring Buffer) con operaciones `enqueue`, `dequeue` y verificación de `is_full` y `is_empty`.
 
+```{dibu}
+:caption: Cola circular `cola_circular_t` de capacidad 8 tras encolar `42` y `84` (`frente = 0`, `final = 2`, `cantidad = 2`). Al llegar al índice 7, el siguiente avance vuelve a `0` mediante `% CAPACIDAD`.
+type: array
+title: Arreglo circular datos[8]
+values: [42, 84, "", "", "", "", "", ""]
+highlight: [0, 1]
+pointers:
+  - {index: 0, label: frente}
+  - {index: 2, label: final}
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

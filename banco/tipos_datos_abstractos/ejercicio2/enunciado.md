@@ -16,6 +16,40 @@ Para demostrar en la práctica que la interfaz independiza al cliente de la repr
 1. **Implementación A (`tiempo_hms.c`):** Estructura desglosada en campos `horas`, `minutos` y `segundos`. Invariante: `t != NULL && t->minutos < 60 && t->segundos < 60`.
 2. **Implementación B (`tiempo_seg.c`):** Estructura compacta almacenando únicamente `unsigned long seg_totales`. Invariante: `t != NULL`. Los selectores calculan su valor al vuelo con `/` y `%`.
 
+```{dibu}
+:caption: Misma interfaz pública en `tiempo.h` respaldada por dos representaciones internas intercambiables (`tiempo_hms.c` frente a `tiempo_seg.c`).
+- type: adt
+  name: tiempo_t
+  operations: ["tiempo_crear", "tiempo_destruir", "tiempo_horas", "tiempo_minutos", "tiempo_segundos", "tiempo_en_segundos", "tiempo_incrementar"]
+- type: struct
+  name: "tiempo_hms.c"
+  fields:
+    - {name: horas, type: "unsigned int", size: 4, align: 4}
+    - {name: minutos, type: "unsigned int", size: 4, align: 4}
+    - {name: segundos, type: "unsigned int", size: 4, align: 4}
+- type: struct
+  name: "tiempo_seg.c"
+  fields:
+    - {name: seg_totales, type: "unsigned long", size: 8, align: 8}
+```
+
+```{dibu}
+:caption: Misma interfaz pública en `tiempo.h` respaldada por dos representaciones internas intercambiables (`tiempo_hms.c` frente a `tiempo_seg.c`).
+- type: adt
+  name: tiempo_t
+  operations: ["tiempo_crear", "tiempo_destruir", "tiempo_horas", "tiempo_minutos", "tiempo_segundos", "tiempo_en_segundos", "tiempo_incrementar"]
+- type: struct
+  name: "tiempo_hms.c"
+  fields:
+    - {name: horas, type: "unsigned int", size: 4, align: 4}
+    - {name: minutos, type: "unsigned int", size: 4, align: 4}
+    - {name: segundos, type: "unsigned int", size: 4, align: 4}
+- type: struct
+  name: "tiempo_seg.c"
+  fields:
+    - {name: seg_totales, type: "unsigned long", size: 8, align: 8}
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

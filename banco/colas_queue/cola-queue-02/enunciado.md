@@ -1,5 +1,12 @@
 Implementar operaciones de inserción y extracción en ambos extremos (frente y final) de la estructura.
 
+```{dibu}
+:caption: Estado de `deque_t` tras insertar `100` y `200` por el final (`push_back`) y antes de extraer `100` por el frente (`pop_front`).
+type: queue
+title: Deque tras push_back(100), push_back(200)
+values: [100, 200]
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

@@ -22,6 +22,32 @@ En `conjunto.c`, la función `static bool conjunto_invariante(const conjunto_t *
   - `conjunto_t *conjunto_union(const conjunto_t *a, const conjunto_t *b);`
   - `conjunto_t *conjunto_interseccion(const conjunto_t *a, const conjunto_t *b);`
 
+```{dibu}
+:caption: Al eliminar `15` de `{5, 15, 25}` (con `capacidad = 5`), se corre `25` hacia la izquierda para mantener contiguos los `cardinal = 2` elementos válidos.
+- type: array
+  title: Antes de ELIMINAR 15 (cardinal = 3, capacidad = 5)
+  values: [5, 15, 25]
+  capacity: 5
+  highlight: [1]
+- type: array
+  title: Después de ELIMINAR 15 (cardinal = 2, capacidad = 5)
+  values: [5, 25]
+  capacity: 5
+```
+
+```{dibu}
+:caption: Al eliminar `15` de `{5, 15, 25}` (con `capacidad = 5`), se corre `25` hacia la izquierda para mantener contiguos los `cardinal = 2` elementos válidos.
+- type: array
+  title: Antes de ELIMINAR 15 (cardinal = 3, capacidad = 5)
+  values: [5, 15, 25]
+  capacity: 5
+  highlight: [1]
+- type: array
+  title: Después de ELIMINAR 15 (cardinal = 2, capacidad = 5)
+  values: [5, 25]
+  capacity: 5
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

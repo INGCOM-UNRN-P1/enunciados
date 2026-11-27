@@ -9,6 +9,20 @@ El programa debe leer comandos por entrada estándar:
 - **Entrada (`stdin`):** Secuencia de comandos línea por línea.
 - **Salida (`stdout`):** Resultados correspondientes a cada operación solicitada.
 
+```{dibu}
+:caption: Representación interna de `tabla_hash_t`: un arreglo fijo `cubetas[17]` donde cada posición apunta al primer `nodo_hash_t` de una lista simplemente enlazada que resuelve colisiones por encadenamiento.
+- type: struct
+  name: tabla_hash_t
+  fields:
+    - {name: cubetas, type: "nodo_hash_t *[17]", size: 136, align: 8}
+- type: struct
+  name: nodo_hash_t
+  fields:
+    - {name: clave, type: "char[64]", size: 64, align: 1}
+    - {name: valor, type: int}
+    - {name: siguiente, type: "struct nodo_hash_t *"}
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c

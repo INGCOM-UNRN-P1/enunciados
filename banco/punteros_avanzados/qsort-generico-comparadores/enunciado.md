@@ -13,6 +13,16 @@ Comandos:
 - `SHOW`: Imprime todos los estudiantes formateados como `ID: <id> | <nombre> | <promedio:.2f>`.
 - `EXIT`: Termina.
 
+```{dibu}
+:caption: Disposición en memoria de cada elemento `estudiante_t` que `qsort` recibe por `const void *` dentro de los comparadores `cmp_promedio_desc`, `cmp_nombre_asc` y `cmp_id_asc`.
+type: struct
+name: estudiante_t
+fields:
+  - {name: id, type: int}
+  - {name: nombre, type: "char[32]", size: 32, align: 1}
+  - {name: promedio, type: float}
+```
+
 ### 📋 Contrato de las Funciones
 
 ```c
