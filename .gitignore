@@ -3,7 +3,7 @@ export/*
 # Generado por `deckard export myst` (deprecado; el CI usa `deckard export html` en _build/html)
 sitio/
 
-# MyST build outputs
+# Salida del sitio HTML generado por `deckard export html`
 _build
 __pycache__/
 *.pyc

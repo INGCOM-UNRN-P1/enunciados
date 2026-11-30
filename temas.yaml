@@ -1,4 +1,4 @@
-# Temario del banco: lo lee `deckard export myst` para el sitio (títulos, unidades, grafo y rutas).
+# Temario del banco: lo lee `deckard export html` para el sitio (títulos, unidades, grafo y rutas).
 # `requiere` son los prerrequisitos de cada tema; los ejercicios los declaran con `dep:<tema>`.
 # `apunte` son las páginas del apunte (rutas en su repositorio) que explican el tema: el sitio enlaza
 # a ellas y `deckard export apunte` escribe en ellas los ejercicios del tema (trazabilidad, Ola 34).
