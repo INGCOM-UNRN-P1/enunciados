@@ -78,7 +78,7 @@ temas:
   matrices:
     titulo: "Matrices y Arreglos Multidimensionales"
     requiere: [arreglos, lazos_anidados]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/1_matrices.md, apunte/bloque_3_algoritmos_estructuras/1A_matrices_dinamicas.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/1_matrices.md]
   punteros:
     titulo: "Punteros y Direccionamiento"
     requiere: [funciones, arreglos]
@@ -142,7 +142,7 @@ temas:
   tad:
     titulo: "Tipos Abstractos de Datos (TAD)"
     requiere: [estructuras, punteros, memoria_dinamica]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/2_tad.md, apunte/bloque_3_algoritmos_estructuras/2A_ownership_tads.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/2_tad.md]
   tipos_datos_abstractos:
     titulo: "Tipos de Datos Abstractos Avanzados"
     requiere: [tad]
@@ -167,11 +167,11 @@ temas:
   algebra_lineal_numerica:
     titulo: "Álgebra Lineal Numérica"
     requiere: [matrices, algoritmos_ordenamiento]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/1_matrices.md, apunte/bloque_3_algoritmos_estructuras/1A_matrices_dinamicas.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/1_matrices.md]
   arboles_binarios:
     titulo: "Árboles Binarios"
     requiere: [tad, recursividad, punteros]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/7_recursividad_intro.md, apunte/bloque_3_algoritmos_estructuras/2A_ownership_tads.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/7_recursividad_intro.md, apunte/bloque_3_algoritmos_estructuras/2_tad.md]
   arboles_balanceados_avl:
     titulo: "Árboles Balanceados (AVL)"
     requiere: [arboles_binarios]
@@ -191,7 +191,7 @@ temas:
   listas_enlazadas:
     titulo: "Listas Enlazadas"
     requiere: [memoria_dinamica, punteros]
-    apunte: [apunte/bloque_2_memoria/5_memoria_dinamica.md, apunte/bloque_3_algoritmos_estructuras/2A_ownership_tads.md]
+    apunte: [apunte/bloque_2_memoria/5_memoria_dinamica.md, apunte/bloque_3_algoritmos_estructuras/2_tad.md]
   colas_prioridad_heaps:
     titulo: "Colas de Prioridad y Montículos"
     requiere: [colas_queue, arboles_binarios]
@@ -203,19 +203,19 @@ temas:
   trie_arboles_prefijo:
     titulo: "Tries (Árboles de Prefijos)"
     requiere: [arboles_binarios, cadenas]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/2A_ownership_tads.md, apunte/bloque_2_memoria/3_secuencias.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/2_tad.md, apunte/bloque_2_memoria/3_secuencias.md]
   skip_lists_probabilisticas:
     titulo: "Skip Lists Probabilísticas"
     requiere: [listas_enlazadas, punteros]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/2A_ownership_tads.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/2_tad.md]
   lru_cache_memorizacion:
     titulo: "Cachés LRU y Memoización"
     requiere: [tad, listas_enlazadas]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/6A_localidad_representacion.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/6_complejidad.md]
   grafos_y_redes:
     titulo: "Grafos y Redes"
     requiere: [estructuras_datos, matrices]
-    apunte: [apunte/bloque_3_algoritmos_estructuras/1A_matrices_dinamicas.md, apunte/bloque_3_algoritmos_estructuras/2_tad.md]
+    apunte: [apunte/bloque_3_algoritmos_estructuras/1_matrices.md, apunte/bloque_3_algoritmos_estructuras/2_tad.md]
   geometria_computacional:
     titulo: "Geometría Computacional"
     requiere: [estructuras, aritmetica]

@@ -11,29 +11,29 @@ tags:
 - intermedia
 verificado: true
 funciones:
-- nombre: resolver_ej_19
+- nombre: resolver_estad_sticas_de_un_array
   retorno: int
   parametros: int n
   descripcion: Lógica de Estadísticas de un Array
 tests_funciones:
-- nombre: test_resolver_ej_19_positivo
-  funcion: resolver_ej_19
-  codigo: 'int res = resolver_ej_19(5);
+- nombre: test_resolver_estad_sticas_de_un_array_positivo
+  funcion: resolver_estad_sticas_de_un_array
+  codigo: 'int res = resolver_estad_sticas_de_un_array(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_19_cero
-  funcion: resolver_ej_19
-  codigo: 'int res = resolver_ej_19(0);
+- nombre: test_resolver_estad_sticas_de_un_array_cero
+  funcion: resolver_estad_sticas_de_un_array
+  codigo: 'int res = resolver_estad_sticas_de_un_array(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_19_negativo
-  funcion: resolver_ej_19
-  codigo: 'int res = resolver_ej_19(-5);
+- nombre: test_resolver_estad_sticas_de_un_array_negativo
+  funcion: resolver_estad_sticas_de_un_array
+  codigo: 'int res = resolver_estad_sticas_de_un_array(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_19_limite
-  funcion: resolver_ej_19
-  codigo: 'int res = resolver_ej_19(100);
+- nombre: test_resolver_estad_sticas_de_un_array_limite
+  funcion: resolver_estad_sticas_de_un_array
+  codigo: 'int res = resolver_estad_sticas_de_un_array(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1

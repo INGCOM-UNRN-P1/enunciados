@@ -11,29 +11,29 @@ tags:
 - intermedia
 verificado: true
 funciones:
-- nombre: resolver_ej_18
+- nombre: resolver_geometr_a_modular
   retorno: int
   parametros: int n
   descripcion: Lógica de Geometría Modular
 tests_funciones:
-- nombre: test_resolver_ej_18_positivo
-  funcion: resolver_ej_18
-  codigo: 'int res = resolver_ej_18(5);
+- nombre: test_resolver_geometr_a_modular_positivo
+  funcion: resolver_geometr_a_modular
+  codigo: 'int res = resolver_geometr_a_modular(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_18_cero
-  funcion: resolver_ej_18
-  codigo: 'int res = resolver_ej_18(0);
+- nombre: test_resolver_geometr_a_modular_cero
+  funcion: resolver_geometr_a_modular
+  codigo: 'int res = resolver_geometr_a_modular(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_18_negativo
-  funcion: resolver_ej_18
-  codigo: 'int res = resolver_ej_18(-5);
+- nombre: test_resolver_geometr_a_modular_negativo
+  funcion: resolver_geometr_a_modular
+  codigo: 'int res = resolver_geometr_a_modular(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_18_limite
-  funcion: resolver_ej_18
-  codigo: 'int res = resolver_ej_18(100);
+- nombre: test_resolver_geometr_a_modular_limite
+  funcion: resolver_geometr_a_modular
+  codigo: 'int res = resolver_geometr_a_modular(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1

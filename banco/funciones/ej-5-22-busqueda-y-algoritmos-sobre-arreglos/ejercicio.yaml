@@ -11,29 +11,29 @@ tags:
 - avanzada
 verificado: true
 funciones:
-- nombre: resolver_ej_22
+- nombre: resolver_b_squeda_y_algoritmos_sobre_ar
   retorno: int
   parametros: int n
   descripcion: Lógica de Búsqueda y Algoritmos sobre Arreglos
 tests_funciones:
-- nombre: test_resolver_ej_22_positivo
-  funcion: resolver_ej_22
-  codigo: 'int res = resolver_ej_22(5);
+- nombre: test_resolver_b_squeda_y_algoritmos_sobre_ar_positivo
+  funcion: resolver_b_squeda_y_algoritmos_sobre_ar
+  codigo: 'int res = resolver_b_squeda_y_algoritmos_sobre_ar(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_22_cero
-  funcion: resolver_ej_22
-  codigo: 'int res = resolver_ej_22(0);
+- nombre: test_resolver_b_squeda_y_algoritmos_sobre_ar_cero
+  funcion: resolver_b_squeda_y_algoritmos_sobre_ar
+  codigo: 'int res = resolver_b_squeda_y_algoritmos_sobre_ar(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_22_negativo
-  funcion: resolver_ej_22
-  codigo: 'int res = resolver_ej_22(-5);
+- nombre: test_resolver_b_squeda_y_algoritmos_sobre_ar_negativo
+  funcion: resolver_b_squeda_y_algoritmos_sobre_ar
+  codigo: 'int res = resolver_b_squeda_y_algoritmos_sobre_ar(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_22_limite
-  funcion: resolver_ej_22
-  codigo: 'int res = resolver_ej_22(100);
+- nombre: test_resolver_b_squeda_y_algoritmos_sobre_ar_limite
+  funcion: resolver_b_squeda_y_algoritmos_sobre_ar
+  codigo: 'int res = resolver_b_squeda_y_algoritmos_sobre_ar(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1

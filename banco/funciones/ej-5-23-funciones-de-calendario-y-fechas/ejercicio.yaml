@@ -11,29 +11,29 @@ tags:
 - avanzada
 verificado: true
 funciones:
-- nombre: resolver_ej_23
+- nombre: resolver_funciones_de_calendario_y_fech
   retorno: int
   parametros: int n
   descripcion: Lógica de Funciones de Calendario y Fechas
 tests_funciones:
-- nombre: test_resolver_ej_23_positivo
-  funcion: resolver_ej_23
-  codigo: 'int res = resolver_ej_23(5);
+- nombre: test_resolver_funciones_de_calendario_y_fech_positivo
+  funcion: resolver_funciones_de_calendario_y_fech
+  codigo: 'int res = resolver_funciones_de_calendario_y_fech(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_23_cero
-  funcion: resolver_ej_23
-  codigo: 'int res = resolver_ej_23(0);
+- nombre: test_resolver_funciones_de_calendario_y_fech_cero
+  funcion: resolver_funciones_de_calendario_y_fech
+  codigo: 'int res = resolver_funciones_de_calendario_y_fech(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_23_negativo
-  funcion: resolver_ej_23
-  codigo: 'int res = resolver_ej_23(-5);
+- nombre: test_resolver_funciones_de_calendario_y_fech_negativo
+  funcion: resolver_funciones_de_calendario_y_fech
+  codigo: 'int res = resolver_funciones_de_calendario_y_fech(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_23_limite
-  funcion: resolver_ej_23
-  codigo: 'int res = resolver_ej_23(100);
+- nombre: test_resolver_funciones_de_calendario_y_fech_limite
+  funcion: resolver_funciones_de_calendario_y_fech
+  codigo: 'int res = resolver_funciones_de_calendario_y_fech(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1

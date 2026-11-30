@@ -11,29 +11,29 @@ tags:
 - intermedia
 verificado: true
 funciones:
-- nombre: resolver_ej_11
+- nombre: resolver_m_ximo_com_n_divisor_mcd
   retorno: int
   parametros: int n
   descripcion: Lógica de Máximo Común Divisor (MCD)
 tests_funciones:
-- nombre: test_resolver_ej_11_positivo
-  funcion: resolver_ej_11
-  codigo: 'int res = resolver_ej_11(5);
+- nombre: test_resolver_m_ximo_com_n_divisor_mcd_positivo
+  funcion: resolver_m_ximo_com_n_divisor_mcd
+  codigo: 'int res = resolver_m_ximo_com_n_divisor_mcd(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_11_cero
-  funcion: resolver_ej_11
-  codigo: 'int res = resolver_ej_11(0);
+- nombre: test_resolver_m_ximo_com_n_divisor_mcd_cero
+  funcion: resolver_m_ximo_com_n_divisor_mcd
+  codigo: 'int res = resolver_m_ximo_com_n_divisor_mcd(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_11_negativo
-  funcion: resolver_ej_11
-  codigo: 'int res = resolver_ej_11(-5);
+- nombre: test_resolver_m_ximo_com_n_divisor_mcd_negativo
+  funcion: resolver_m_ximo_com_n_divisor_mcd
+  codigo: 'int res = resolver_m_ximo_com_n_divisor_mcd(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_11_limite
-  funcion: resolver_ej_11
-  codigo: 'int res = resolver_ej_11(100);
+- nombre: test_resolver_m_ximo_com_n_divisor_mcd_limite
+  funcion: resolver_m_ximo_com_n_divisor_mcd
+  codigo: 'int res = resolver_m_ximo_com_n_divisor_mcd(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1

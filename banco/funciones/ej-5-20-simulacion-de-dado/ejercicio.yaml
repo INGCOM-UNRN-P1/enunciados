@@ -11,29 +11,29 @@ tags:
 - intermedia
 verificado: true
 funciones:
-- nombre: resolver_ej_20
+- nombre: resolver_simulaci_n_de_dado
   retorno: int
   parametros: int n
   descripcion: Lógica de Simulación de Dado
 tests_funciones:
-- nombre: test_resolver_ej_20_positivo
-  funcion: resolver_ej_20
-  codigo: 'int res = resolver_ej_20(5);
+- nombre: test_resolver_simulaci_n_de_dado_positivo
+  funcion: resolver_simulaci_n_de_dado
+  codigo: 'int res = resolver_simulaci_n_de_dado(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_20_cero
-  funcion: resolver_ej_20
-  codigo: 'int res = resolver_ej_20(0);
+- nombre: test_resolver_simulaci_n_de_dado_cero
+  funcion: resolver_simulaci_n_de_dado
+  codigo: 'int res = resolver_simulaci_n_de_dado(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_20_negativo
-  funcion: resolver_ej_20
-  codigo: 'int res = resolver_ej_20(-5);
+- nombre: test_resolver_simulaci_n_de_dado_negativo
+  funcion: resolver_simulaci_n_de_dado
+  codigo: 'int res = resolver_simulaci_n_de_dado(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_20_limite
-  funcion: resolver_ej_20
-  codigo: 'int res = resolver_ej_20(100);
+- nombre: test_resolver_simulaci_n_de_dado_limite
+  funcion: resolver_simulaci_n_de_dado
+  codigo: 'int res = resolver_simulaci_n_de_dado(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1

@@ -11,29 +11,29 @@ tags:
 - intermedia
 verificado: true
 funciones:
-- nombre: resolver_ej_14
+- nombre: resolver_conversi_n_de_bases
   retorno: int
   parametros: int n
   descripcion: Lógica de Conversión de Bases
 tests_funciones:
-- nombre: test_resolver_ej_14_positivo
-  funcion: resolver_ej_14
-  codigo: 'int res = resolver_ej_14(5);
+- nombre: test_resolver_conversi_n_de_bases_positivo
+  funcion: resolver_conversi_n_de_bases
+  codigo: 'int res = resolver_conversi_n_de_bases(5);
 
     assert(res >= 0 || res == 10);'
-- nombre: test_resolver_ej_14_cero
-  funcion: resolver_ej_14
-  codigo: 'int res = resolver_ej_14(0);
+- nombre: test_resolver_conversi_n_de_bases_cero
+  funcion: resolver_conversi_n_de_bases
+  codigo: 'int res = resolver_conversi_n_de_bases(0);
 
     assert(res == 0 || res >= 0);'
-- nombre: test_resolver_ej_14_negativo
-  funcion: resolver_ej_14
-  codigo: 'int res = resolver_ej_14(-5);
+- nombre: test_resolver_conversi_n_de_bases_negativo
+  funcion: resolver_conversi_n_de_bases
+  codigo: 'int res = resolver_conversi_n_de_bases(-5);
 
     assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_ej_14_limite
-  funcion: resolver_ej_14
-  codigo: 'int res = resolver_ej_14(100);
+- nombre: test_resolver_conversi_n_de_bases_limite
+  funcion: resolver_conversi_n_de_bases
+  codigo: 'int res = resolver_conversi_n_de_bases(100);
 
     assert(res >= 0 || res == 200);'
 unidad: 1
