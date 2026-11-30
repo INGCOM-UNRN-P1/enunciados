@@ -44,7 +44,7 @@ jobs:
 
       # Ejercicios, temario, guías y trazabilidad con el apunte; falla si hay errores.
       - name: Lint del banco
-        run: uvx --from "$DECKARD" deckard lint --apunte .apunte --max 100
+        run: uvx --from "$DECKARD" deckard bank lint --apunte .apunte --max 100
 
       # Falla (sin publicar nada) si hay ejercicios inválidos, un paquete no se puede armar o no pasa
       # la verificación, falta el SVG de un diagrama o una página del apunte de temas.yaml no existe.
