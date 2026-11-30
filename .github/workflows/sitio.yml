@@ -1,5 +1,7 @@
-# Sitio del banco: deckard genera desde banco/, guias/ y temas.yaml las páginas MyST,
-# el TOC de myst.yml, un .ripkg por ejercicio y paquetes/catalogo.json; nada de eso se versiona.
+# Sitio del banco: `deckard export html` genera desde banco/, guias/ y temas.yaml el sitio HTML
+# completo (páginas, .md/.json/.ripkg por ejercicio y paquetes/catalogo.json), sin MyST ni Node;
+# nada de eso se versiona. Los diagramas dibu/plantuml/estructura salen de los SVG versionados en
+# cada ejercicio (banco/**/diagramas/).
 name: Sitio
 
 on:
@@ -20,7 +22,7 @@ concurrency:
 
 env:
   # deckard fijado a un commit publicado (nunca por nombre en PyPI).
-  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@e4c4775f132d9f590d1bb86c7e513ba0b9c6ba6c
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@befb967a4015fcf11be7721d504b850944add862
   BASE_URL: /${{ github.event.repository.name }}
 
 jobs:
@@ -44,35 +46,27 @@ jobs:
       - name: Lint del banco
         run: uvx --from "$DECKARD" deckard lint --apunte .apunte --max 100
 
-      # Falla si hay ejercicios inválidos, un paquete no se puede armar o no pasa la verificación.
-      - name: Páginas, TOC, paquetes .ripkg y catálogo
-        run: uvx --from "$DECKARD" deckard export myst --apunte .apunte
+      # Falla (sin publicar nada) si hay ejercicios inválidos, un paquete no se puede armar o no pasa
+      # la verificación, falta el SVG de un diagrama o una página del apunte de temas.yaml no existe.
+      - name: Sitio HTML, paquetes .ripkg y catálogo
+        run: >-
+          uvx --from "$DECKARD" deckard export html
+          --apunte .apunte --theme unrn-p1 --base-url "$BASE_URL" --salida _build/html
 
-      - uses: actions/setup-node@v7
+      # Enlaces internos del sitio, sin red. Los absolutos (`$BASE_URL/...`) se resuelven montando la
+      # salida bajo ese prefijo.
+      - name: Preparar la verificación de enlaces
+        run: |
+          mkdir -p _verificar
+          ln -s "$PWD/_build/html" "_verificar$BASE_URL"
+
+      - name: Enlaces internos
+        uses: lycheeverse/lychee-action@v2
         with:
-          node-version: "24"
-
-      # PlantUML (Java, Graphviz y el .jar) para el plugin plantuml-myst; dibuja de antemano
-      # los diagramas de las páginas ya generadas, con caché entre builds.
-      - name: PlantUML
-        uses: INGCOM-UNRN/plantuml-myst@main
-        with:
-          proyecto: .
-
-      - name: Instalar MyST
-        run: npm install -g mystmd
-
-      # Con ~1600 páginas y los plugins de diagramas, el build pasa los 6 GB: el heap por
-      # omisión de Node no alcanza.
-      - name: Construir el HTML
-        env:
-          NODE_OPTIONS: --max-old-space-size=10240
-        run: myst build --html
-
-      # Los paquetes y el catálogo con URL estable (<sitio>/paquetes/catalogo.json),
-      # además de las copias que MyST enlaza desde cada página.
-      - name: Publicar paquetes y catálogo
-        run: cp -r sitio/paquetes _build/html/paquetes
+          args: --offline --no-progress --root-dir ${{ github.workspace }}/_verificar '_build/html/**/*.html'
+          # Hasta corregir los enlaces rotos que ya tienen algunos enunciados (reglas/, archivos de
+          # ejercicios/ y libs/), el informe no frena el despliegue; después pasar a `true`.
+          fail: false
 
       - uses: actions/upload-pages-artifact@v5
         with:

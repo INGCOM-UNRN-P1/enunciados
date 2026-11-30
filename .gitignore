@@ -1,6 +1,6 @@
 export/*
 
-# Generado por `deckard export myst` (lo arma el CI): páginas, paquetes y catálogo
+# Generado por `deckard export myst` (deprecado; el CI usa `deckard export html` en _build/html)
 sitio/
 
 # MyST build outputs
