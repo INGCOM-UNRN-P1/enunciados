@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-test-default-switch
 ¿Por qué toda sentencia `switch` debe contener obligatoriamente una cláusula
-`default` según la [Regla 0x1003h](../../reglas/1_control.md#0x1003h), incluso
+`default` según la [Regla 0x1003h](https://ingcom-unrn-p1.github.io/reglas/1_control.md#0x1003h), incluso
 si el programador cree haber cubierto todos los casos posibles?
 
 -   **[*plus ultra*]:** Implementar una función `int obtener_dias_trimestre(int

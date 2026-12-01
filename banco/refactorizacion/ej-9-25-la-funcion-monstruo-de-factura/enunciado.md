@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-ref-funcion-monstruo
 La siguiente función viola el Principio de Responsabilidad Única ([Regla
-0x2005h](../../reglas/2_funciones.md#0x2005h)) y mezcla E/S con cálculos.
+0x2005h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2005h)) y mezcla E/S con cálculos.
 Descomponela en al menos 3 funciones atómicas puras y un `main` interactivo:
 
 ```{code-block} c

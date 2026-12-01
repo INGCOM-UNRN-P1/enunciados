@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-test-una-asercion
 El siguiente bloque de pruebas viola la [Regla
-0x2006h](../../reglas/2_funciones.md#0x2006h) (una aserción o caso por función
+0x2006h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2006h) (una aserción o caso por función
 de prueba). Refactorizalo en funciones independientes con nombres descriptivos:
 
 ```{code-block} c

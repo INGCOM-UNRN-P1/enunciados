@@ -2,7 +2,7 @@
 :label: ej-test-nombres-variables
 Refactorizá el siguiente código reemplazando los nombres de variables crípticos
 por identificadores claros en `snake_case` según la [Regla
-0x0007h](../../reglas/0_sintaxis.md#0x0007h):
+0x0007h](https://ingcom-unrn-p1.github.io/reglas/0_sintaxis.md#0x0007h):
 
 ```{code-block} c
 :linenos:

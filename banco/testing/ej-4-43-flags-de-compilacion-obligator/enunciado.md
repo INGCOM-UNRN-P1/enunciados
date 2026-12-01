@@ -2,7 +2,7 @@
 :label: ej-test-flags-compilacion
 Explicá qué detecta cada uno de los siguientes flags de `gcc` y por qué son
 obligatorios en las buenas prácticas de ingeniería ([Regla
-0x5002h](../../reglas/5_buenas_practicas.md#0x5002h)):
+0x5002h](https://ingcom-unrn-p1.github.io/reglas/5_buenas_practicas.md#0x5002h)):
 - `-Wall`
 - `-Wextra`
 - `-Werror`

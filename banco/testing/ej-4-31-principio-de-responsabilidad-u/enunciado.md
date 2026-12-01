@@ -2,7 +2,7 @@
 :label: ej-test-srp-refactor
 La siguiente función realiza tres tareas simultáneas: calcular la suma de un
 arreglo, buscar el máximo y contar negativos. Refactorizala en tres funciones
-atómicas según la [Regla 0x2005h](../../reglas/2_funciones.md#0x2005h):
+atómicas según la [Regla 0x2005h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2005h):
 
 ``` c
 void procesar_todo(const int arr[], int n, int *suma, int *maximo, int *negativos);

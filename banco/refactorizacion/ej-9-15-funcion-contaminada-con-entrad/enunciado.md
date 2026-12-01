@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-ref-contaminada-io
 La siguiente función viola la [Regla
-0x2002h](../../reglas/2_funciones.md#0x2002h) porque realiza `printf` adentro
+0x2002h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2002h) porque realiza `printf` adentro
 del cálculo. Refactorizala para que sea una función pura y testeable:
 
 ```{code-block} c

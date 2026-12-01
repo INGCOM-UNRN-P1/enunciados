@@ -7,7 +7,7 @@ módulo rompa silenciosamente a otro.
 -   **[*plus ultra*]:** Proponer una solución basada en interfaces limpias de
     funciones en archivos de cabecera `.h`.
 -   **[*plus ultra*]:** Citar la [Regla
-    0x2004h](../../reglas/2_funciones.md#0x2004h) y sus consecuencias de
+    0x2004h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2004h) y sus consecuencias de
     ingeniería.
 
 :::

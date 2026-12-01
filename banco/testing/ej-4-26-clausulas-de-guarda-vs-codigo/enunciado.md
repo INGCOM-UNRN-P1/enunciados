@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-test-guardas-vs-flecha
 Refactorizá la siguiente función anidada aplicando **cláusulas de guarda** según
-la [Regla 0x2001h](../../reglas/2_funciones.md#0x2001h):
+la [Regla 0x2001h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2001h):
 
 ```{code-block} c
 :linenos:

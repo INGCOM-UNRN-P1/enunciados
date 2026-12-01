@@ -38,7 +38,7 @@ arreglos disponibles para todo el proyecto.
   resultados en `*minimo` y `*maximo`.
 - **Casos borde**: Retorna `false` si `arreglo == NULL`, `cantidad == 0` o si
   alguno de los punteros de salida es `NULL`. Retorna `true` ante éxito.
-- **Suite provista**: [`libs/punteros/prueba.c`](libs/punteros/prueba.c).
+- **Suite provista**: `libs/punteros/prueba.c`.
 
 ### 📋 Contrato de las Funciones
 

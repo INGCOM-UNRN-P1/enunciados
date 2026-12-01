@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-test-estilo-allman
 Identificá las violaciones de la [Regla
-0x000Bh](../../reglas/0_sintaxis.md#0x000bh) (Estilo Allman) en el siguiente
+0x000Bh](https://ingcom-unrn-p1.github.io/reglas/0_sintaxis.md#0x000bh) (Estilo Allman) en el siguiente
 código y reescribilo con las llaves correctamente alineadas en su propia línea:
 
 ```{code-block} c

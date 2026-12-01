@@ -33,7 +33,7 @@ bool es_positivo(int n) {
 -   **[*plus ultra*]:** Explicar por qué las funciones puras son triviales de
     testear en comparación con las funciones impuras.
 -   **[*plus ultra*]:** Reformular `sumar_con_log` para cumplir con la [Regla
-    0x2002h](../../reglas/2_funciones.md#0x2002h).
+    0x2002h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2002h).
 
 :::
 

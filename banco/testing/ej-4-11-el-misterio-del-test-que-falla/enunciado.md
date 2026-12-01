@@ -37,7 +37,7 @@ int main(void)
 ```
 
 -   **[*plus ultra*]:** Identificar la violación de la [Regla
-    0x2004h](../../reglas/2_funciones.md#0x2004h).
+    0x2004h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2004h).
 -   **[*plus ultra*]:** Refactorizar `acumular` para que reciba el total actual
     y retorne el nuevo total de forma pura.
 

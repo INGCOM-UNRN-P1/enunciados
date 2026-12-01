@@ -9,7 +9,7 @@ int r2d(char c){if(c=='I')return 1;if(c=='V')return 5;if(c=='X')return 10;if(c==
 
 -   **[*plus ultra*]:** Refactorizar a un `switch` con cláusula `default`
     retornando `-1` ante error ([Regla
-    0x1003h](../../reglas/1_control.md#0x1003h)).
+    0x1003h](https://ingcom-unrn-p1.github.io/reglas/1_control.md#0x1003h)).
 -   **[*plus ultra*]:** Escribir tests unitarios con `assert()`.
 
 :::

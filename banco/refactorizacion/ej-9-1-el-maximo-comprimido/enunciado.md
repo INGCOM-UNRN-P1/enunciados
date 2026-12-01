@@ -17,11 +17,11 @@ int f(int a,int b){return(a>b)?a:b;}
 :::{solution} ej-ref-maximo-comprimido
 :class: dropdown
 **Diagnóstico:**
-- Violación de la [Regla 0x1007h](../../reglas/1_control.md#0x1007h): uso del
+- Violación de la [Regla 0x1007h](https://ingcom-unrn-p1.github.io/reglas/1_control.md#0x1007h): uso del
   operador ternario `?:`.
-- Violación de la [Regla 0x000Bh](../../reglas/0_sintaxis.md#0x000bh): llaves en
+- Violación de la [Regla 0x000Bh](https://ingcom-unrn-p1.github.io/reglas/0_sintaxis.md#0x000bh): llaves en
   la misma línea (no es Allman).
-- Violación de la [Regla 0x0007h](../../reglas/0_sintaxis.md#0x0007h):
+- Violación de la [Regla 0x0007h](https://ingcom-unrn-p1.github.io/reglas/0_sintaxis.md#0x0007h):
   identificadores de una letra `f, a, b`.
 
 **Código Refactorizado:**

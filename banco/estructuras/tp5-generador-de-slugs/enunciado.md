@@ -1,4 +1,4 @@
-Implementar el módulo [`slug_generator.h`](ejercicios/ejercicio2/slug_generator.h) para transformar títulos arbitrarios en identificadores amigables para URL (slugs):
+Implementar el módulo `ejercicios/ejercicio2/slug_generator.h` para transformar títulos arbitrarios en identificadores amigables para URL (slugs):
 
 - `bool generar_slug(const cadena_segura_t *titulo, cadena_segura_t *slug);`  
   Normaliza `titulo` convirtiendo mayúsculas a minúsculas, sustituyendo caracteres no alfanuméricos por guiones (`-`), y colapsando múltiples guiones consecutivos en uno solo, sin guiones al inicio ni al final.

@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-ref-menu-ifs
 Refactorizá la siguiente selección de opciones a una estructura `switch` clara
-con cláusula `default` ([Regla 0x1003h](../../reglas/1_control.md#0x1003h)):
+con cláusula `default` ([Regla 0x1003h](https://ingcom-unrn-p1.github.io/reglas/1_control.md#0x1003h)):
 
 ```{code-block} c
 :linenos:

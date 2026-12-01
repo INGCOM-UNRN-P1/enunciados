@@ -9,7 +9,7 @@
     Cuenta elementos en el intervalo cerrado `[limite_inf, limite_sup]` usando
     aritmética de punteros.
 - **Tests provistos**:
-  [`ejercicios/ejercicio2/prueba.c`](ejercicios/ejercicio2/prueba.c).
+  `ejercicios/ejercicio2/prueba.c`.
 
 Usa la biblioteca del ejercicio `tp3-libpunteros`.
 

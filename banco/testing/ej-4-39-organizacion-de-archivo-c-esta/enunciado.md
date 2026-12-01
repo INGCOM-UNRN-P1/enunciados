@@ -1,7 +1,7 @@
 :::{exercise}
 :label: ej-test-organizacion-archivo
 Ordená las siguientes secciones de un archivo `.c` según la [Regla
-0x5005h](../../reglas/5_buenas_practicas.md#0x5005h):
+0x5005h](https://ingcom-unrn-p1.github.io/reglas/5_buenas_practicas.md#0x5005h):
 - Implementación de funciones públicas
 - Inclusiones de bibliotecas estándar (`<stdio.h>`)
 - Inclusiones de cabeceras propias (`"modulo.h"`)

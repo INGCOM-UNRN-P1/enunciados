@@ -2,7 +2,7 @@
 :label: ej-ref-arrow-code
 Refactorizá la siguiente función anidada en forma de flecha aplicando
 **cláusulas de guarda** según la [Regla
-0x2001h](../../reglas/2_funciones.md#0x2001h):
+0x2001h](https://ingcom-unrn-p1.github.io/reglas/2_funciones.md#0x2001h):
 
 ```{code-block} c
 :linenos:

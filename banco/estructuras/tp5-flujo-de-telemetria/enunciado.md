@@ -1,4 +1,4 @@
-Implementar el módulo [`sensor_flujo.h`](ejercicios/ejercicio1/sensor_flujo.h) para procesar secuencias continuas de mediciones tomadas por sensores de campo:
+Implementar el módulo `ejercicios/ejercicio1/sensor_flujo.h` para procesar secuencias continuas de mediciones tomadas por sensores de campo:
 
 - `bool cargar_muestras(arreglo_dinamico_t *muestras, const int *valores, size_t n);`  
   Carga un lote de `n` mediciones en el arreglo dinámico `muestras`.

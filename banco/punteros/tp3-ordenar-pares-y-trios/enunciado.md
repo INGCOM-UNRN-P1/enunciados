@@ -10,7 +10,7 @@
     arreglo estrictamente con aritmética de punteros y retorna `true` si guardó
     la suma en `*resultado`, o `false` ante punteros nulos.
 - **Tests provistos**:
-  [`ejercicios/ejercicio1/prueba.c`](ejercicios/ejercicio1/prueba.c).
+  `ejercicios/ejercicio1/prueba.c`.
 
 Usa la biblioteca del ejercicio `tp3-libpunteros`.
 

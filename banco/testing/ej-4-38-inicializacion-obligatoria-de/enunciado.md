@@ -2,7 +2,7 @@
 :label: ej-test-inicializacion-vars
 Analizá qué comportamiento indefinido (*Undefined Behavior*) ocurre en la
 siguiente función y corregilo aplicando la [Regla
-0x0003h](../../reglas/0_sintaxis.md#0x0003h):
+0x0003h](https://ingcom-unrn-p1.github.io/reglas/0_sintaxis.md#0x0003h):
 
 ```{code-block} c
 :linenos:

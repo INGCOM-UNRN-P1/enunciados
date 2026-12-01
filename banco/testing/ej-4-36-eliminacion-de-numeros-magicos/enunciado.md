@@ -2,7 +2,7 @@
 :label: ej-test-numeros-magicos
 Refactorizá la siguiente función reemplazando todos los **números mágicos** por
 constantes simbólicas (`#define` o `const`) descriptivas según la [Regla
-0x0004h](../../reglas/0_sintaxis.md#0x0004h):
+0x0004h](https://ingcom-unrn-p1.github.io/reglas/0_sintaxis.md#0x0004h):
 
 ```{code-block} c
 :linenos:
