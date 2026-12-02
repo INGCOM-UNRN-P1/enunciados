@@ -22,7 +22,7 @@ temas:
   entorno_y_git:
     titulo: "Entorno de Trabajo y Git"
     requiere: []
-    apunte: [guias/entorno.md, guias/git.md, guias/github.md]
+    apunte: [manual/2_desarrollo/entorno.md]
   sintaxis:
     titulo: "Sintaxis Básica de C"
     requiere: []
