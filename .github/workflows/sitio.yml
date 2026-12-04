@@ -22,7 +22,7 @@ concurrency:
 
 env:
   # deckard fijado a un commit publicado (nunca por nombre en PyPI).
-  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@acb82f19b6d70a1213da39d6f451bc06a626abc5
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@4e461f181f89fc0966755da60253a1b77050f6d5
   BASE_URL: /${{ github.event.repository.name }}
 
 jobs:
