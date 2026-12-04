@@ -2,8 +2,6 @@
 Convertir un número entero decimal a su representación en una cadena de texto
 hexadecimal.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:** Similar a la conversión a binario, pero usando 16 como base.
@@ -36,35 +34,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Decimal a hexadecimal
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ecimal_a_hexadecimal(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

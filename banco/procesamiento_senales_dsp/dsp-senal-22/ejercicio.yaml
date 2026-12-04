@@ -17,38 +17,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_dsp_senal_22
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Filtro FIR con Coeficientes Simétricos
-    de Fase Lineal
-tests_funciones:
-- nombre: test_ejecutar_dsp_senal_22_positivo
-  funcion: ejecutar_dsp_senal_22
-  codigo: 'int res = ejecutar_dsp_senal_22(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_dsp_senal_22_cero
-  funcion: ejecutar_dsp_senal_22
-  codigo: 'int res = ejecutar_dsp_senal_22(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_dsp_senal_22_negativo
-  funcion: ejecutar_dsp_senal_22
-  codigo: 'int res = ejecutar_dsp_senal_22(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_dsp_senal_22_valor_limite
-  funcion: ejecutar_dsp_senal_22
-  codigo: 'int res = ejecutar_dsp_senal_22(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_dsp_senal_22_valor_unitario
-  funcion: ejecutar_dsp_senal_22
-  codigo: 'int res = ejecutar_dsp_senal_22(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

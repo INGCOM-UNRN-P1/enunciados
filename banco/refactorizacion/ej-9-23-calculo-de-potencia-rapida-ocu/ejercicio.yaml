@@ -15,37 +15,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__potencia_rapida_ocu
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Cálculo de Potencia Rápida Oculto
-tests_funciones:
-- nombre: test_proc__potencia_rapida_ocu_positivo
-  funcion: proc__potencia_rapida_ocu
-  codigo: 'int res = proc__potencia_rapida_ocu(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__potencia_rapida_ocu_cero
-  funcion: proc__potencia_rapida_ocu
-  codigo: 'int res = proc__potencia_rapida_ocu(0);
-
-    assert(res == 0);'
-- nombre: test_proc__potencia_rapida_ocu_negativo
-  funcion: proc__potencia_rapida_ocu
-  codigo: 'int res = proc__potencia_rapida_ocu(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__potencia_rapida_ocu_valor_limite
-  funcion: proc__potencia_rapida_ocu
-  codigo: 'int res = proc__potencia_rapida_ocu(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__potencia_rapida_ocu_valor_unitario
-  funcion: proc__potencia_rapida_ocu
-  codigo: 'int res = proc__potencia_rapida_ocu(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 5
 modulo: Ingeniería de Software y Calidad en C
 subtema: clean_code

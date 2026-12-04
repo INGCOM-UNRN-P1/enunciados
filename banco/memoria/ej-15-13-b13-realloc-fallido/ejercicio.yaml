@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__b13_realloc_fallido
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Realloc Fallido
-tests_funciones:
-- nombre: test_proc__b13_realloc_fallido_positivo
-  funcion: proc__b13_realloc_fallido
-  codigo: 'int res = proc__b13_realloc_fallido(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__b13_realloc_fallido_cero
-  funcion: proc__b13_realloc_fallido
-  codigo: 'int res = proc__b13_realloc_fallido(0);
-
-    assert(res == 0);'
-- nombre: test_proc__b13_realloc_fallido_negativo
-  funcion: proc__b13_realloc_fallido
-  codigo: 'int res = proc__b13_realloc_fallido(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__b13_realloc_fallido_valor_limite
-  funcion: proc__b13_realloc_fallido
-  codigo: 'int res = proc__b13_realloc_fallido(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__b13_realloc_fallido_valor_unitario
-  funcion: proc__b13_realloc_fallido
-  codigo: 'int res = proc__b13_realloc_fallido(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: pilas_y_colas

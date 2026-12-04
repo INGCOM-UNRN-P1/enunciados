@@ -3,8 +3,6 @@ Escribir una función que reemplace todas las ocurrencias de una subcadena por
 otra dentro de una cadena principal. La función debe manejar cambios en la
 longitud de la cadena, lo que usualmente requiere memoria dinámica.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:**
@@ -45,35 +43,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Reemplazar subcadena
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_reemplazar_subcadena(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

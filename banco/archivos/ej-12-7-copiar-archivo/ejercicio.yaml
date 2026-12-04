@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__12_7_copiar_archivo
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Copiar Archivo
-tests_funciones:
-- nombre: test_proc__12_7_copiar_archivo_positivo
-  funcion: proc__12_7_copiar_archivo
-  codigo: 'int res = proc__12_7_copiar_archivo(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__12_7_copiar_archivo_cero
-  funcion: proc__12_7_copiar_archivo
-  codigo: 'int res = proc__12_7_copiar_archivo(0);
-
-    assert(res == 0);'
-- nombre: test_proc__12_7_copiar_archivo_negativo
-  funcion: proc__12_7_copiar_archivo
-  codigo: 'int res = proc__12_7_copiar_archivo(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__12_7_copiar_archivo_valor_limite
-  funcion: proc__12_7_copiar_archivo
-  codigo: 'int res = proc__12_7_copiar_archivo(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__12_7_copiar_archivo_valor_unitario
-  funcion: proc__12_7_copiar_archivo
-  codigo: 'int res = proc__12_7_copiar_archivo(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: archivo

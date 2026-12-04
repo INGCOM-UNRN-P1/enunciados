@@ -2,7 +2,6 @@ Crear dos funciones complementarias para manejar arreglos: una para que el
 usuario ingrese datos y llene un arreglo, y otra para mostrar el contenido del
 arreglo de una forma clara y legible.
 
-
 :::{tip} Ayuda (pseudocódigo)
 :class: dropdown
 ```{code-block} pseudocode
@@ -30,35 +29,6 @@ FIN PROCEDIMIENTO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Carga y muestra
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_10_1_carga_y_muestra(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

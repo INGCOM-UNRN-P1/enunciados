@@ -17,38 +17,6 @@ tags:
 - dep:memoria_dinamica
 - dep:punteros
 verificado: true
-funciones:
-- nombre: ejecutar_lista_enl_26
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Clonación de Lista Enlazada con Punteros
-    Aleatorios Random Pointer
-tests_funciones:
-- nombre: test_ejecutar_lista_enl_26_positivo
-  funcion: ejecutar_lista_enl_26
-  codigo: 'int res = ejecutar_lista_enl_26(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_lista_enl_26_cero
-  funcion: ejecutar_lista_enl_26
-  codigo: 'int res = ejecutar_lista_enl_26(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_lista_enl_26_negativo
-  funcion: ejecutar_lista_enl_26
-  codigo: 'int res = ejecutar_lista_enl_26(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_lista_enl_26_valor_limite
-  funcion: ejecutar_lista_enl_26
-  codigo: 'int res = ejecutar_lista_enl_26(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_lista_enl_26_valor_unitario
-  funcion: ejecutar_lista_enl_26
-  codigo: 'int res = ejecutar_lista_enl_26(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 dificultad: intermedia
 prerrequisitos:

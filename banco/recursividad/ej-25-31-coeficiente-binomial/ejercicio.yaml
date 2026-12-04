@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_coeficiente_binomial
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Coeficiente Binomial
-tests_funciones:
-- nombre: test_proc_coeficiente_binomial_positivo
-  funcion: proc_coeficiente_binomial
-  codigo: 'int res = proc_coeficiente_binomial(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_coeficiente_binomial_cero
-  funcion: proc_coeficiente_binomial
-  codigo: 'int res = proc_coeficiente_binomial(0);
-
-    assert(res == 0);'
-- nombre: test_proc_coeficiente_binomial_negativo
-  funcion: proc_coeficiente_binomial
-  codigo: 'int res = proc_coeficiente_binomial(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_coeficiente_binomial_valor_limite
-  funcion: proc_coeficiente_binomial
-  codigo: 'int res = proc_coeficiente_binomial(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_coeficiente_binomial_valor_unitario
-  funcion: proc_coeficiente_binomial
-  codigo: 'int res = proc_coeficiente_binomial(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: induccion

@@ -3,8 +3,6 @@ Escribir una función que determine si una cadena es un anagrama de otra (es
 decir, si ambas tienen los mismos caracteres con la misma frecuencia), ignorando
 mayúsculas/minúsculas y espacios.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso (Arreglo de Frecuencias):**
@@ -51,35 +49,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Anagrama
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int ejecutar_ej_11_6_b6_anagrama(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

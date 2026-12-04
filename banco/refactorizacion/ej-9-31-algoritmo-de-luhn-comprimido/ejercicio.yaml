@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_o_de_luhn_comprimido
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Algoritmo de Luhn Comprimido
-tests_funciones:
-- nombre: test_proc_o_de_luhn_comprimido_positivo
-  funcion: proc_o_de_luhn_comprimido
-  codigo: 'int res = proc_o_de_luhn_comprimido(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_o_de_luhn_comprimido_cero
-  funcion: proc_o_de_luhn_comprimido
-  codigo: 'int res = proc_o_de_luhn_comprimido(0);
-
-    assert(res == 0);'
-- nombre: test_proc_o_de_luhn_comprimido_negativo
-  funcion: proc_o_de_luhn_comprimido
-  codigo: 'int res = proc_o_de_luhn_comprimido(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_o_de_luhn_comprimido_valor_limite
-  funcion: proc_o_de_luhn_comprimido
-  codigo: 'int res = proc_o_de_luhn_comprimido(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_o_de_luhn_comprimido_valor_unitario
-  funcion: proc_o_de_luhn_comprimido
-  codigo: 'int res = proc_o_de_luhn_comprimido(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 5
 modulo: Ingeniería de Software y Calidad en C
 subtema: clean_code

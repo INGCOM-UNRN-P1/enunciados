@@ -11,38 +11,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: proc_acteres_escape_ascii
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Secuencias de Escape en Literales de
-    Cadena
-tests_funciones:
-- nombre: test_proc_acteres_escape_ascii_positivo
-  funcion: proc_acteres_escape_ascii
-  codigo: 'int res = proc_acteres_escape_ascii(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_acteres_escape_ascii_cero
-  funcion: proc_acteres_escape_ascii
-  codigo: 'int res = proc_acteres_escape_ascii(0);
-
-    assert(res == 0);'
-- nombre: test_proc_acteres_escape_ascii_negativo
-  funcion: proc_acteres_escape_ascii
-  codigo: 'int res = proc_acteres_escape_ascii(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_acteres_escape_ascii_valor_limite
-  funcion: proc_acteres_escape_ascii
-  codigo: 'int res = proc_acteres_escape_ascii(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_acteres_escape_ascii_valor_unitario
-  funcion: proc_acteres_escape_ascii
-  codigo: 'int res = proc_acteres_escape_ascii(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 1
 modulo: Fundamentos y Estructuras de Control
 subtema: recordar

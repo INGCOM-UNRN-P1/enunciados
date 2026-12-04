@@ -3,8 +3,6 @@ Desarrollar una función que verifique si una cadena de texto representa un
 número de punto flotante válido. La validación debe seguir un conjunto de reglas
 específicas.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Reglas de Validación:**
@@ -59,35 +57,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de ¿Es un número válido?
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__es_un_numero_valido(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

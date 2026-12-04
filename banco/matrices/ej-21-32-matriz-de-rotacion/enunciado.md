@@ -1,7 +1,5 @@
 Implementar funciones para crear y aplicar matrices de rotación 2D y 3D.
 
-
-
 ``` c
 double **matriz_rotacion_2d(double angulo);
 double **matriz_rotacion_3d_x(double angulo);
@@ -14,35 +12,6 @@ double **matriz_rotacion_3d_z(double angulo);
 $$
 R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}
 $$
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Matriz de rotación
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_2_matriz_de_rotacion(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_8_21_callback_simple
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Callback Simple
-tests_funciones:
-- nombre: test_proc_8_21_callback_simple_positivo
-  funcion: proc_8_21_callback_simple
-  codigo: 'int res = proc_8_21_callback_simple(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_8_21_callback_simple_cero
-  funcion: proc_8_21_callback_simple
-  codigo: 'int res = proc_8_21_callback_simple(0);
-
-    assert(res == 0);'
-- nombre: test_proc_8_21_callback_simple_negativo
-  funcion: proc_8_21_callback_simple
-  codigo: 'int res = proc_8_21_callback_simple(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_8_21_callback_simple_valor_limite
-  funcion: proc_8_21_callback_simple
-  codigo: 'int res = proc_8_21_callback_simple(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_8_21_callback_simple_valor_unitario
-  funcion: proc_8_21_callback_simple
-  codigo: 'int res = proc_8_21_callback_simple(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: callback

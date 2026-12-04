@@ -10,35 +10,6 @@ correcta desde el arreglo.
 - **Ventaja**: Reemplaza una estructura `switch` o `if-else` larga por una
   simple indexación de arreglo, lo que hace el código más compacto y extensible.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Tabla de Despacho (Dispatch Table)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_espacho_dispatch_tab(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.

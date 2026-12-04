@@ -1,7 +1,5 @@
 Escribir un programa que demuestre la alineación de memoria en structs:
 
-
-
 ```{code-block} c
 :linenos:
 struct sin_padding
@@ -31,35 +29,6 @@ int main()
     return 0;
 }
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Visualizar Alineación
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_isualizar_alineacion(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

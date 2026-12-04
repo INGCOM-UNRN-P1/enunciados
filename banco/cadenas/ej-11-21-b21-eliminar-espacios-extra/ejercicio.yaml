@@ -26,37 +26,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_minar_espacios_extra
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Eliminar espacios extra
-tests_funciones:
-- nombre: test_proc_minar_espacios_extra_positivo
-  funcion: proc_minar_espacios_extra
-  codigo: 'int res = proc_minar_espacios_extra(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_minar_espacios_extra_cero
-  funcion: proc_minar_espacios_extra
-  codigo: 'int res = proc_minar_espacios_extra(0);
-
-    assert(res == 0);'
-- nombre: test_proc_minar_espacios_extra_negativo
-  funcion: proc_minar_espacios_extra
-  codigo: 'int res = proc_minar_espacios_extra(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_minar_espacios_extra_valor_limite
-  funcion: proc_minar_espacios_extra
-  codigo: 'int res = proc_minar_espacios_extra(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_minar_espacios_extra_valor_unitario
-  funcion: proc_minar_espacios_extra
-  codigo: 'int res = proc_minar_espacios_extra(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: procesamiento_texto

@@ -1,42 +1,11 @@
 Calcular el histograma de una imagen (frecuencia de cada nivel de intensidad).
 
-
-
 ``` c
 void calcular_histograma(int **imagen, int filas, int cols, int *histograma);
 ```
 
 El histograma tiene 256 posiciones (0-255) que cuentan la frecuencia de cada
 intensidad.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Histograma de Imagen
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_histograma_de_imagen(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

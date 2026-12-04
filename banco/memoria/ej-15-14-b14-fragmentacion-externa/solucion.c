@@ -3,12 +3,6 @@
 
 #define N 1000
 
-int proc_ragmentacion_externa(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main()
 {
     void *ptrs[N];

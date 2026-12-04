@@ -1,11 +1,9 @@
 Escribir un fragmento de código que produzca un desbordamiento de búfer en el
 Heap y explicar cómo AddressSanitizer reporta dicho error.
 
-
 Creá matriz donde cada fila tiene diferente cantidad de columnas.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -24,7 +22,6 @@ for (int i = 0; i < filas; i++)
 Creá matriz contigua en memoria (un solo `malloc` para datos).
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -48,7 +45,6 @@ Implementá acceso a matriz unidimensional como bidimensional.
 
 **Orientación:**
 
-
 ``` c
 int *matriz = malloc(filas * cols * sizeof(int));
 // Acceso: matriz[i * cols + j]
@@ -64,7 +60,6 @@ MAT(matriz, 2, 3, cols) = 42;
 Implementá función para redimensionar array preservando datos.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -87,7 +82,6 @@ Creá array dinámico de strings donde cada string también es dinámico.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 char **strings = malloc(n * sizeof(char *));
@@ -109,7 +103,6 @@ free(strings);
 Creá estructura que contenga arrays dinámicos.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -140,7 +133,6 @@ Implementá lista donde cada nodo contiene un string dinámico.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 typedef struct nodo
@@ -168,7 +160,6 @@ void liberar_nodo(nodo_t *nodo)
 Implementá una estructura de categorías donde cada categoría contiene un arreglo dinámico de subcategorías y un nombre dinámico:
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -212,7 +203,6 @@ Implementá matriz triangular inferior (solo almacená elementos <= diagonal).
 - Fila i tiene i+1 elementos
 - Total elementos: n(n+1)/2
 
-
 ``` c
 int **matriz = malloc(n * sizeof(int *));
 for (int i = 0; i < n; i++)
@@ -226,7 +216,6 @@ for (int i = 0; i < n; i++)
 Implementá copia profunda de estructura con punteros.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -253,7 +242,6 @@ estudiante_t *copiar(const estudiante_t *orig)
 Creá una matriz bidimensional dinámica booleana/entera para registrar conexiones entre $N$ elementos.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -292,7 +280,6 @@ Creá array dinámico de estructuras que contienen punteros.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 typedef struct
@@ -316,7 +303,6 @@ free(libros);
 Implementá un contenedor indexado de punteros a estructuras con redimensionamiento dinámico cuando la capacidad se agote.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -351,7 +337,6 @@ Implementá matriz dispersa con lista de triplas (fila, col, valor).
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 typedef struct
@@ -375,7 +360,6 @@ typedef struct
 Implementá buffer circular con redimensionamiento.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -411,7 +395,6 @@ Implementá función que modifica puntero pasado como argumento.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 void insertar_inicio(nodo_t **cabeza, int valor)
@@ -431,7 +414,6 @@ insertar_inicio(&lista, 42); // Pasa dirección del puntero
 Creá array tridimensional dinámico.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -468,7 +450,6 @@ Implementá pool de objetos para evitar malloc/free frecuentes.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 typedef struct
@@ -496,7 +477,6 @@ void pool_free(pool_t *p, void *obj)
 Implementá sistema de conteo de referencias para compartir datos.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -532,7 +512,6 @@ Implementá wrapper de malloc/free que registre asignaciones.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 typedef struct
@@ -557,7 +536,6 @@ void mostrar_leaks()
 ```
 
 ---
-
 
 :::{danger} Orden de Liberación
 
@@ -645,39 +623,9 @@ free(p);         // 1 después
 
 :::
 
-
 Estas consignas cubren gestión avanzada de memoria y estructuras dinámicas
 complejas, esenciales para implementar TADs y aplicaciones de performance
 crítica.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Heap Buffer Overflow
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_heap_buffer_overflow(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

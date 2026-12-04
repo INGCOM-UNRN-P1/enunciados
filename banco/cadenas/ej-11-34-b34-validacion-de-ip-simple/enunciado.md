@@ -2,8 +2,6 @@
 Crear una función que verifique si una cadena representa una dirección IPv4
 válida. Debe consistir en cuatro números entre 0 y 255, separados por puntos.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:**
@@ -39,35 +37,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Validación de IP simple
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_idacion_de_ip_simple(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

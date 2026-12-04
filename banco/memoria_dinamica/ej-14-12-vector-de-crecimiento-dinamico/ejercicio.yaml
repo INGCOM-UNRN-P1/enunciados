@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_crecimiento_dinamico
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Vector de Crecimiento Dinámico
-tests_funciones:
-- nombre: test_proc_crecimiento_dinamico_positivo
-  funcion: proc_crecimiento_dinamico
-  codigo: 'int res = proc_crecimiento_dinamico(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_crecimiento_dinamico_cero
-  funcion: proc_crecimiento_dinamico
-  codigo: 'int res = proc_crecimiento_dinamico(0);
-
-    assert(res == 0);'
-- nombre: test_proc_crecimiento_dinamico_negativo
-  funcion: proc_crecimiento_dinamico
-  codigo: 'int res = proc_crecimiento_dinamico(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_crecimiento_dinamico_valor_limite
-  funcion: proc_crecimiento_dinamico
-  codigo: 'int res = proc_crecimiento_dinamico(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_crecimiento_dinamico_valor_unitario
-  funcion: proc_crecimiento_dinamico
-  codigo: 'int res = proc_crecimiento_dinamico(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: heap

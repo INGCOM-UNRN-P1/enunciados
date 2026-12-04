@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_histograma_de_imagen
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Histograma de Imagen
-tests_funciones:
-- nombre: test_proc_histograma_de_imagen_positivo
-  funcion: proc_histograma_de_imagen
-  codigo: 'int res = proc_histograma_de_imagen(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_histograma_de_imagen_cero
-  funcion: proc_histograma_de_imagen
-  codigo: 'int res = proc_histograma_de_imagen(0);
-
-    assert(res == 0);'
-- nombre: test_proc_histograma_de_imagen_negativo
-  funcion: proc_histograma_de_imagen
-  codigo: 'int res = proc_histograma_de_imagen(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_histograma_de_imagen_valor_limite
-  funcion: proc_histograma_de_imagen
-  codigo: 'int res = proc_histograma_de_imagen(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_histograma_de_imagen_valor_unitario
-  funcion: proc_histograma_de_imagen
-  codigo: 'int res = proc_histograma_de_imagen(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: histograma

@@ -17,37 +17,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: ejecutar_dsp_senal_02
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Filtro Pasa-Bajos IIR de Primer Orden
-tests_funciones:
-- nombre: test_ejecutar_dsp_senal_02_positivo
-  funcion: ejecutar_dsp_senal_02
-  codigo: 'int res = ejecutar_dsp_senal_02(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_dsp_senal_02_cero
-  funcion: ejecutar_dsp_senal_02
-  codigo: 'int res = ejecutar_dsp_senal_02(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_dsp_senal_02_negativo
-  funcion: ejecutar_dsp_senal_02
-  codigo: 'int res = ejecutar_dsp_senal_02(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_dsp_senal_02_valor_limite
-  funcion: ejecutar_dsp_senal_02
-  codigo: 'int res = ejecutar_dsp_senal_02(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_dsp_senal_02_valor_unitario
-  funcion: ejecutar_dsp_senal_02
-  codigo: 'int res = ejecutar_dsp_senal_02(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

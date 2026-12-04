@@ -22,8 +22,6 @@ Matriz C (2x2): [[58, 64], [139, 154]]
 
 ::::
 
-
-
 :::{mermaid}
 flowchart TD
     A["Inicio"] --> B["i = 0..m-1"]
@@ -37,35 +35,6 @@ flowchart TD
     C -- "Fin del lazo j" --> B
     B -- "Fin del lazo i" --> H["Fin"]
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Multiplicación de matrices
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_licacion_de_matrices(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

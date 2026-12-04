@@ -3,8 +3,6 @@ Implementar una forma simple de compresión de cadenas llamada Run-Length
 Encoding. Esta técnica compacta una cadena reemplazando secuencias de caracteres
 idénticos por el número de repeticiones seguido del carácter.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:**
@@ -41,35 +39,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Compresión RLE (Run-Length Encoding)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ion_rle_run_length_e(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

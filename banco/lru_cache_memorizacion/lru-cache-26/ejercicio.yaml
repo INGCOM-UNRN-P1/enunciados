@@ -17,38 +17,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_lru_cache_26
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Caché con Costo Variable y Presupuesto
-    de Memoria en Bytes
-tests_funciones:
-- nombre: test_ejecutar_lru_cache_26_positivo
-  funcion: ejecutar_lru_cache_26
-  codigo: 'int res = ejecutar_lru_cache_26(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_lru_cache_26_cero
-  funcion: ejecutar_lru_cache_26
-  codigo: 'int res = ejecutar_lru_cache_26(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_lru_cache_26_negativo
-  funcion: ejecutar_lru_cache_26
-  codigo: 'int res = ejecutar_lru_cache_26(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_lru_cache_26_valor_limite
-  funcion: ejecutar_lru_cache_26
-  codigo: 'int res = ejecutar_lru_cache_26(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_lru_cache_26_valor_unitario
-  funcion: ejecutar_lru_cache_26
-  codigo: 'int res = ejecutar_lru_cache_26(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

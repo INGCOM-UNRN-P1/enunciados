@@ -2,8 +2,6 @@
 Dividir una cadena en una secuencia de "tokens" (subcadenas) basándose en un
 carácter delimitador. La función `strtok` de C es un ejemplo clásico de esto.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Modificación _in-place_:** `strtok` funciona modificando la cadena
@@ -51,35 +49,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Tokenización
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_11_8_b8_tokenizacion(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

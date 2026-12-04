@@ -42,7 +42,6 @@ Matriz de ejemplo (2×3):
 [ 4, 5, 6 ]
 ```
 
-
 :::
 
 :::{tab-item} Salida
@@ -53,11 +52,9 @@ Suma de filas: [6, 15]
 Suma de columnas: [5, 7, 9]
 ```
 
-
 :::
 
 ::::
-
 
 #### Requisitos y Precondiciones
 
@@ -94,35 +91,6 @@ Suma de columnas: [5, 7, 9]
     `val <= 0`, debe retornar `0` sin realizar ningún otro procesamiento.
 
 #
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Suma por Filas y Columnas
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_por_filas_y_columnas(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

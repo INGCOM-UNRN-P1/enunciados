@@ -1,7 +1,5 @@
 Implementar funciones que calculen diferentes normas de una matriz.
 
-
-
 ``` c
 double norma_frobenius(double **matriz, int filas, int cols);
 double norma_maxima(double **matriz, int filas, int cols);
@@ -14,35 +12,6 @@ double norma_uno(double **matriz, int filas, int cols);
 fila)
 
 **Norma uno:** $||A||_1 = \max_j \sum_i |a_{ij}|$ (máxima suma de columna)
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Norma de matriz
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_1_24_norma_de_matriz(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

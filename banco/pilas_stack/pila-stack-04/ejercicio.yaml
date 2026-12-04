@@ -17,38 +17,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: ejecutar_pila_stack_04
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Conversión de Expresión Infija a Postfija
-    RPN con Algoritmo Shunting-Yard
-tests_funciones:
-- nombre: test_ejecutar_pila_stack_04_positivo
-  funcion: ejecutar_pila_stack_04
-  codigo: 'int res = ejecutar_pila_stack_04(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_pila_stack_04_cero
-  funcion: ejecutar_pila_stack_04
-  codigo: 'int res = ejecutar_pila_stack_04(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_pila_stack_04_negativo
-  funcion: ejecutar_pila_stack_04
-  codigo: 'int res = ejecutar_pila_stack_04(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_pila_stack_04_valor_limite
-  funcion: ejecutar_pila_stack_04
-  codigo: 'int res = ejecutar_pila_stack_04(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_pila_stack_04_valor_unitario
-  funcion: ejecutar_pila_stack_04
-  codigo: 'int res = ejecutar_pila_stack_04(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

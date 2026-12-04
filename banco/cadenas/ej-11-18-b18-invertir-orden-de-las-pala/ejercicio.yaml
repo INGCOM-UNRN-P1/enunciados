@@ -24,37 +24,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: proc_ir_orden_de_las_pala
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Invertir orden de las palabras
-tests_funciones:
-- nombre: test_proc_ir_orden_de_las_pala_positivo
-  funcion: proc_ir_orden_de_las_pala
-  codigo: 'int res = proc_ir_orden_de_las_pala(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_ir_orden_de_las_pala_cero
-  funcion: proc_ir_orden_de_las_pala
-  codigo: 'int res = proc_ir_orden_de_las_pala(0);
-
-    assert(res == 0);'
-- nombre: test_proc_ir_orden_de_las_pala_negativo
-  funcion: proc_ir_orden_de_las_pala
-  codigo: 'int res = proc_ir_orden_de_las_pala(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_ir_orden_de_las_pala_valor_limite
-  funcion: proc_ir_orden_de_las_pala
-  codigo: 'int res = proc_ir_orden_de_las_pala(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_ir_orden_de_las_pala_valor_unitario
-  funcion: proc_ir_orden_de_las_pala
-  codigo: 'int res = proc_ir_orden_de_las_pala(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: procesamiento_texto

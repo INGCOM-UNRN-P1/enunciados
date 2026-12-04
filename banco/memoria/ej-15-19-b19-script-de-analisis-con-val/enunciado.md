@@ -1,7 +1,5 @@
 Crear un Makefile que incluya targets para análisis automático:
 
-
-
 ```{code-block} makefile
 :linenos:
 .PHONY: valgrind
@@ -18,35 +16,6 @@ asan:
 	./programa
 
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Script de Análisis con Valgrind
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__de_analisis_con_val(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

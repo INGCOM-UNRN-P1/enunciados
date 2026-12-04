@@ -2,8 +2,6 @@
 Escribir una función que invierta el orden de las palabras en una frase. Por
 ejemplo, "Hola Mundo desde C" se convertiría en "C desde Mundo Hola".
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso (dos pasos):**
@@ -30,35 +28,6 @@ FIN PROCEDIMIENTO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Invertir orden de las palabras
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ir_orden_de_las_pala(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

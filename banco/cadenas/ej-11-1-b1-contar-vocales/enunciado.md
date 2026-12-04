@@ -3,8 +3,6 @@ Escribir una función que cuente el número total de vocales (a, e, i, o, u) en
 una cadena de texto. La función no debe distinguir entre mayúsculas y
 minúsculas.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Entrada:** Una cadena de caracteres.
@@ -43,35 +41,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Contar vocales
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__1_b1_contar_vocales(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

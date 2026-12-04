@@ -17,38 +17,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: ejecutar_lru_cache_08
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Cálculo de la Tasa de Aciertos Hit Rate
-    de la Caché
-tests_funciones:
-- nombre: test_ejecutar_lru_cache_08_positivo
-  funcion: ejecutar_lru_cache_08
-  codigo: 'int res = ejecutar_lru_cache_08(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_lru_cache_08_cero
-  funcion: ejecutar_lru_cache_08
-  codigo: 'int res = ejecutar_lru_cache_08(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_lru_cache_08_negativo
-  funcion: ejecutar_lru_cache_08
-  codigo: 'int res = ejecutar_lru_cache_08(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_lru_cache_08_valor_limite
-  funcion: ejecutar_lru_cache_08
-  codigo: 'int res = ejecutar_lru_cache_08(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_lru_cache_08_valor_unitario
-  funcion: ejecutar_lru_cache_08
-  codigo: 'int res = ejecutar_lru_cache_08(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

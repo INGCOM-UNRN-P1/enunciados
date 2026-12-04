@@ -16,38 +16,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_hilos_conc_22
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Cancelación Segura y Limpieza de Recursos
-    en Hilos
-tests_funciones:
-- nombre: test_ejecutar_hilos_conc_22_positivo
-  funcion: ejecutar_hilos_conc_22
-  codigo: 'int res = ejecutar_hilos_conc_22(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_hilos_conc_22_cero
-  funcion: ejecutar_hilos_conc_22
-  codigo: 'int res = ejecutar_hilos_conc_22(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_hilos_conc_22_negativo
-  funcion: ejecutar_hilos_conc_22
-  codigo: 'int res = ejecutar_hilos_conc_22(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_hilos_conc_22_valor_limite
-  funcion: ejecutar_hilos_conc_22
-  codigo: 'int res = ejecutar_hilos_conc_22(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_hilos_conc_22_valor_unitario
-  funcion: ejecutar_hilos_conc_22
-  codigo: 'int res = ejecutar_hilos_conc_22(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 5
 modulo: Ingeniería de Software y Calidad en C

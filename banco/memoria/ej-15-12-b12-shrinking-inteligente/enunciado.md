@@ -2,8 +2,6 @@ Implementar un vector que no solo crece, sino que también reduce su capacidad
 cuando el tamaño cae por debajo de 1/4 de la capacidad. Esto evita el overhead
 de memoria manteniendo estabilidad.
 
-
-
 ```{code-block} c
 :linenos:
 void vector_pop(vector_t *v)
@@ -19,35 +17,6 @@ void vector_pop(vector_t *v)
     }
 }
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Shrinking Inteligente
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_hrinking_inteligente(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

@@ -4,8 +4,6 @@ que convierta un título en un slug: debe estar en minúsculas, los espacios deb
 ser reemplazados por guiones y se deben eliminar todos los caracteres no
 alfanuméricos.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:**
@@ -40,35 +38,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Generador de "Slugs"
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_0_generador_de_slugs(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

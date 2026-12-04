@@ -3,8 +3,6 @@ Escribir una función que tome una frase y la modifique de tal manera que cada
 palabra individual quede invertida, pero el orden de las palabras en la frase se
 mantenga intacto.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Entrada:** Una cadena de caracteres que representa una frase.
@@ -48,35 +46,6 @@ FIN PROCEDIMIENTO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Invertir palabras en una frase
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ir_palabras_en_una_f(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

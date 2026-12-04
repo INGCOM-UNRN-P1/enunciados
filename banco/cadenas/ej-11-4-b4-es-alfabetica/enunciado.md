@@ -2,8 +2,6 @@
 Crear una función que determine si una cadena contiene únicamente caracteres
 alfabéticos (de la 'a' a la 'z', mayúsculas o minúsculas).
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:** Recorrer la cadena. Para cada carácter, verificar si está
@@ -33,35 +31,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de ¿Es alfabética?
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_1_4_b4_es_alfabetica(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

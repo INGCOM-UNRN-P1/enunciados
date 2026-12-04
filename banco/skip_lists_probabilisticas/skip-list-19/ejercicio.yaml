@@ -19,38 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_skip_list_19
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Implementación de Mapa Clave-Valor Ordenado
-    con Skip List
-tests_funciones:
-- nombre: test_ejecutar_skip_list_19_positivo
-  funcion: ejecutar_skip_list_19
-  codigo: 'int res = ejecutar_skip_list_19(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_skip_list_19_cero
-  funcion: ejecutar_skip_list_19
-  codigo: 'int res = ejecutar_skip_list_19(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_skip_list_19_negativo
-  funcion: ejecutar_skip_list_19
-  codigo: 'int res = ejecutar_skip_list_19(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_skip_list_19_valor_limite
-  funcion: ejecutar_skip_list_19
-  codigo: 'int res = ejecutar_skip_list_19(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_skip_list_19_valor_unitario
-  funcion: ejecutar_skip_list_19
-  codigo: 'int res = ejecutar_skip_list_19(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

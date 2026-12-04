@@ -16,37 +16,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: proc_ar_eventos_en_un_log
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Registrar eventos en un log
-tests_funciones:
-- nombre: test_proc_ar_eventos_en_un_log_positivo
-  funcion: proc_ar_eventos_en_un_log
-  codigo: 'int res = proc_ar_eventos_en_un_log(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_ar_eventos_en_un_log_cero
-  funcion: proc_ar_eventos_en_un_log
-  codigo: 'int res = proc_ar_eventos_en_un_log(0);
-
-    assert(res == 0);'
-- nombre: test_proc_ar_eventos_en_un_log_negativo
-  funcion: proc_ar_eventos_en_un_log
-  codigo: 'int res = proc_ar_eventos_en_un_log(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_ar_eventos_en_un_log_valor_limite
-  funcion: proc_ar_eventos_en_un_log
-  codigo: 'int res = proc_ar_eventos_en_un_log(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_ar_eventos_en_un_log_valor_unitario
-  funcion: proc_ar_eventos_en_un_log
-  codigo: 'int res = proc_ar_eventos_en_un_log(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: registro_eventos

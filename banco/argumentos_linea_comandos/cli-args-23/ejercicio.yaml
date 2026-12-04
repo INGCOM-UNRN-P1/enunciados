@@ -16,38 +16,6 @@ tags:
 - dep:punteros
 - dep:cadenas
 verificado: true
-funciones:
-- nombre: ejecutar_cli_args_23
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Argumentos de Límites de Memoria y Timeout
-    de Ejecución
-tests_funciones:
-- nombre: test_ejecutar_cli_args_23_positivo
-  funcion: ejecutar_cli_args_23
-  codigo: 'int res = ejecutar_cli_args_23(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_cli_args_23_cero
-  funcion: ejecutar_cli_args_23
-  codigo: 'int res = ejecutar_cli_args_23(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_cli_args_23_negativo
-  funcion: ejecutar_cli_args_23
-  codigo: 'int res = ejecutar_cli_args_23(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_cli_args_23_valor_limite
-  funcion: ejecutar_cli_args_23
-  codigo: 'int res = ejecutar_cli_args_23(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_cli_args_23_valor_unitario
-  funcion: ejecutar_cli_args_23
-  codigo: 'int res = ejecutar_cli_args_23(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 dificultad: intermedia
 prerrequisitos:

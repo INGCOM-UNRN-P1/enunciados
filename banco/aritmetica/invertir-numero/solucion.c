@@ -9,13 +9,6 @@ catedra_p1
 #include <stdio.h>
 #include <stdlib.h>
 
-
-int ejecutar_invertir_numero(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void)
 {
     int numero = 0;

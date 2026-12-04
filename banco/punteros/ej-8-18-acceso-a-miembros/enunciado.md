@@ -1,6 +1,5 @@
 Dada una estructura:
 
-
 ``` c
 typedef struct
 {
@@ -13,35 +12,6 @@ Implementar `void trasladar(punto_t *p, int dx, int dy)` que modifique las
 coordenadas del punto sumando `dx` y `dy`.
 
 **Notación:** Usar el operador `->` para acceder a miembros: `p->x += dx;`
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Acceso a Miembros
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_18_acceso_a_miembros(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

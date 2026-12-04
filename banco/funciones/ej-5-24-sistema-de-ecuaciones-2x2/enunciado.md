@@ -1,6 +1,5 @@
 Implementá funciones modulares para resolver y verificar sistemas de ecuaciones lineales 2×2 mediante la regla de Cramer:
 
-
 ```
 a₁x + b₁y = c₁
 a₂x + b₂y = c₂
@@ -48,39 +47,11 @@ Cada función debe tener:
 Estas consignas practican modularización, reutilización, paso de parámetros y
 diseño de interfaces de funciones.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Lógica de Sistema de Ecuaciones 2x2
- * Precondiciones: Parámetros dentro del dominio válido de la operación.
- * Postcondiciones: Retorna el valor procesado.
- */
-int resolver_ej_24(int n);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Caso general
-```text
-val = 10
-Retorno esperado calculado
-```
-:::
-:::{tab-item} Caso límite
-```text
-val = 0
-Retorno 0 o manejo de borde
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.
 2. **Casos vacíos o neutros:** Contemplar adecuadamente entradas con longitud cero o valores neutros según corresponda.
+
 ### 🎯 Criterios de Aceptación
 
 - [ ] El código compila limpiamente bajo estándar C11 sin warnings con flags estrictos (`-Wall -Wextra -Werror`).

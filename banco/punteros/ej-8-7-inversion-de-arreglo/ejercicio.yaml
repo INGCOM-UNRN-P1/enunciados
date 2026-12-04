@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_inversion_de_arreglo
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Inversión de arreglo
-tests_funciones:
-- nombre: test_proc_inversion_de_arreglo_positivo
-  funcion: proc_inversion_de_arreglo
-  codigo: 'int res = proc_inversion_de_arreglo(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_inversion_de_arreglo_cero
-  funcion: proc_inversion_de_arreglo
-  codigo: 'int res = proc_inversion_de_arreglo(0);
-
-    assert(res == 0);'
-- nombre: test_proc_inversion_de_arreglo_negativo
-  funcion: proc_inversion_de_arreglo
-  codigo: 'int res = proc_inversion_de_arreglo(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_inversion_de_arreglo_valor_limite
-  funcion: proc_inversion_de_arreglo
-  codigo: 'int res = proc_inversion_de_arreglo(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_inversion_de_arreglo_valor_unitario
-  funcion: proc_inversion_de_arreglo
-  codigo: 'int res = proc_inversion_de_arreglo(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: arreglo

@@ -20,37 +20,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_9_eliminar_por_valor
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Eliminar por Valor
-tests_funciones:
-- nombre: test_proc_9_eliminar_por_valor_positivo
-  funcion: proc_9_eliminar_por_valor
-  codigo: 'int res = proc_9_eliminar_por_valor(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_9_eliminar_por_valor_cero
-  funcion: proc_9_eliminar_por_valor
-  codigo: 'int res = proc_9_eliminar_por_valor(0);
-
-    assert(res == 0);'
-- nombre: test_proc_9_eliminar_por_valor_negativo
-  funcion: proc_9_eliminar_por_valor
-  codigo: 'int res = proc_9_eliminar_por_valor(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_9_eliminar_por_valor_valor_limite
-  funcion: proc_9_eliminar_por_valor
-  codigo: 'int res = proc_9_eliminar_por_valor(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_9_eliminar_por_valor_valor_unitario
-  funcion: proc_9_eliminar_por_valor
-  codigo: 'int res = proc_9_eliminar_por_valor(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: arboles_binarios

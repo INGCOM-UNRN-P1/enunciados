@@ -4,13 +4,6 @@
  */
 #include <stdio.h>
 
-
-int ejecutar_fsm_estados_20(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void) {
     int entrada = 0;
     int estado_actual = 0;

@@ -17,38 +17,6 @@ tags:
 - dep:memoria_dinamica
 - dep:punteros
 verificado: true
-funciones:
-- nombre: ejecutar_lista_enl_14
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Fusión de Dos Listas Enlazadas Ordenadas
-    en una Nueva
-tests_funciones:
-- nombre: test_ejecutar_lista_enl_14_positivo
-  funcion: ejecutar_lista_enl_14
-  codigo: 'int res = ejecutar_lista_enl_14(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_lista_enl_14_cero
-  funcion: ejecutar_lista_enl_14
-  codigo: 'int res = ejecutar_lista_enl_14(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_lista_enl_14_negativo
-  funcion: ejecutar_lista_enl_14
-  codigo: 'int res = ejecutar_lista_enl_14(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_lista_enl_14_valor_limite
-  funcion: ejecutar_lista_enl_14
-  codigo: 'int res = ejecutar_lista_enl_14(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_lista_enl_14_valor_unitario
-  funcion: ejecutar_lista_enl_14
-  codigo: 'int res = ejecutar_lista_enl_14(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 dificultad: intermedia
 tipo: practica_guiada

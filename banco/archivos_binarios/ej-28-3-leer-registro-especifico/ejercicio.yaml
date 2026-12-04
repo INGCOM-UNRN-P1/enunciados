@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__registro_especifico
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Leer Registro Específico
-tests_funciones:
-- nombre: test_proc__registro_especifico_positivo
-  funcion: proc__registro_especifico
-  codigo: 'int res = proc__registro_especifico(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__registro_especifico_cero
-  funcion: proc__registro_especifico
-  codigo: 'int res = proc__registro_especifico(0);
-
-    assert(res == 0);'
-- nombre: test_proc__registro_especifico_negativo
-  funcion: proc__registro_especifico
-  codigo: 'int res = proc__registro_especifico(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__registro_especifico_valor_limite
-  funcion: proc__registro_especifico
-  codigo: 'int res = proc__registro_especifico(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__registro_especifico_valor_unitario
-  funcion: proc__registro_especifico
-  codigo: 'int res = proc__registro_especifico(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: fwrite

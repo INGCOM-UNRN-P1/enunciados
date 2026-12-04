@@ -1,7 +1,5 @@
 Implementar el destructor correspondiente:
 
-
-
 ``` c
 void persona_destruir(persona_t **ptr_persona);
 ```
@@ -11,35 +9,6 @@ void persona_destruir(persona_t **ptr_persona);
 - Verificar que el puntero no sea `NULL`.
 - Poner el puntero en `NULL` después de liberar.
 - Manejar correctamente el doble puntero.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Destrucción de Persona
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_struccion_de_persona(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

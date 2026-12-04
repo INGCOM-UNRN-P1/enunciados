@@ -19,37 +19,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_os_ocultos_de_malloc
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Costos Ocultos de malloc
-tests_funciones:
-- nombre: test_proc_os_ocultos_de_malloc_positivo
-  funcion: proc_os_ocultos_de_malloc
-  codigo: 'int res = proc_os_ocultos_de_malloc(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_os_ocultos_de_malloc_cero
-  funcion: proc_os_ocultos_de_malloc
-  codigo: 'int res = proc_os_ocultos_de_malloc(0);
-
-    assert(res == 0);'
-- nombre: test_proc_os_ocultos_de_malloc_negativo
-  funcion: proc_os_ocultos_de_malloc
-  codigo: 'int res = proc_os_ocultos_de_malloc(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_os_ocultos_de_malloc_valor_limite
-  funcion: proc_os_ocultos_de_malloc
-  codigo: 'int res = proc_os_ocultos_de_malloc(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_os_ocultos_de_malloc_valor_unitario
-  funcion: proc_os_ocultos_de_malloc
-  codigo: 'int res = proc_os_ocultos_de_malloc(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: pilas_y_colas

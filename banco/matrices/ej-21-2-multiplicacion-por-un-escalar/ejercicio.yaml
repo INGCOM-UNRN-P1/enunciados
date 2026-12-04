@@ -24,37 +24,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_acion_por_un_escalar
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Multiplicación por un escalar
-tests_funciones:
-- nombre: test_proc_acion_por_un_escalar_positivo
-  funcion: proc_acion_por_un_escalar
-  codigo: 'int res = proc_acion_por_un_escalar(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_acion_por_un_escalar_cero
-  funcion: proc_acion_por_un_escalar
-  codigo: 'int res = proc_acion_por_un_escalar(0);
-
-    assert(res == 0);'
-- nombre: test_proc_acion_por_un_escalar_negativo
-  funcion: proc_acion_por_un_escalar
-  codigo: 'int res = proc_acion_por_un_escalar(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_acion_por_un_escalar_valor_limite
-  funcion: proc_acion_por_un_escalar
-  codigo: 'int res = proc_acion_por_un_escalar(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_acion_por_un_escalar_valor_unitario
-  funcion: proc_acion_por_un_escalar
-  codigo: 'int res = proc_acion_por_un_escalar(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: multiplicacion

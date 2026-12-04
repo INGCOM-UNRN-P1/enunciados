@@ -2,13 +2,6 @@
 #include <stdlib.h>
 #include <string.h>
 
-
-int proc_fer_overflow_en_heap(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main()
 {
     char *buffer = malloc(10);

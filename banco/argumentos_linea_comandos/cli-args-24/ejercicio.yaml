@@ -16,38 +16,6 @@ tags:
 - dep:punteros
 - dep:cadenas
 verificado: true
-funciones:
-- nombre: ejecutar_cli_args_24
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Procesamiento de Archivos de Configuración
-    Pasados por CLI
-tests_funciones:
-- nombre: test_ejecutar_cli_args_24_positivo
-  funcion: ejecutar_cli_args_24
-  codigo: 'int res = ejecutar_cli_args_24(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_cli_args_24_cero
-  funcion: ejecutar_cli_args_24
-  codigo: 'int res = ejecutar_cli_args_24(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_cli_args_24_negativo
-  funcion: ejecutar_cli_args_24
-  codigo: 'int res = ejecutar_cli_args_24(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_cli_args_24_valor_limite
-  funcion: ejecutar_cli_args_24
-  codigo: 'int res = ejecutar_cli_args_24(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_cli_args_24_valor_unitario
-  funcion: ejecutar_cli_args_24
-  codigo: 'int res = ejecutar_cli_args_24(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 dificultad: intermedia
 prerrequisitos:

@@ -11,43 +11,11 @@ función debe ser `char** dividir_cadena(const char *s, const char
   que recorra el arreglo y libere cada cadena, y finalmente libere el arreglo de
   punteros.
 
-
-
 ---
-
 
 Un puntero a función almacena la dirección de memoria de una función ejecutable.
 Permite pasar funciones como argumentos a otras funciones, creando código más
 genérico y extensible.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Devolución de un Arreglo de Cadenas (Tokenizer)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__de_un_arreglo_de_ca(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

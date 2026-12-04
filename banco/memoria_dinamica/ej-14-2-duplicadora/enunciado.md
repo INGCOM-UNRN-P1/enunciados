@@ -6,35 +6,6 @@ Implementar `int* duplicar_arreglo(const int *origen, size_t tamano)`.
 3.  Recorrer el arreglo de origen y copiar cada elemento al nuevo arreglo.
 4.  Retornar el puntero al nuevo arreglo.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Duplicadora
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int ejecutar_ej_14_2_duplicadora(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.

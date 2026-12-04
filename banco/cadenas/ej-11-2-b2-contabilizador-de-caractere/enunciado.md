@@ -3,8 +3,6 @@ Implementar una función que calcule la frecuencia de aparición de cada caráct
 dentro de una cadena y muestre el resultado para aquellos caracteres que
 aparecen al menos una vez.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Estructura de Datos:** Un arreglo de contadores es ideal para esto. Dado
@@ -48,35 +46,6 @@ FIN PROCEDIMIENTO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Contabilizador de caracteres
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_lizador_de_caractere(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

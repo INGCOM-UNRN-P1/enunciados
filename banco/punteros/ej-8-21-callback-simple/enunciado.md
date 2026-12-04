@@ -3,7 +3,6 @@ una función a cada elemento del arreglo.
 
 **Ejemplo de uso:**
 
-
 ``` c
 void duplicar_elemento(int *x)
 {
@@ -13,35 +12,6 @@ int arr[] = {1, 2, 3, 4, 5};
 aplicar(arr, 5, duplicar_elemento);
 // arr ahora es {2, 4, 6, 8, 10}
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Callback Simple
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_8_21_callback_simple(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

@@ -11,38 +11,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: ejecutar_b1_rec_concepto_c_12
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Concatenación de Tokens con Operador
-    Doble Hash
-tests_funciones:
-- nombre: test_ejecutar_b1_rec_concepto_c_12_positivo
-  funcion: ejecutar_b1_rec_concepto_c_12
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_12(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_b1_rec_concepto_c_12_cero
-  funcion: ejecutar_b1_rec_concepto_c_12
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_12(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_b1_rec_concepto_c_12_negativo
-  funcion: ejecutar_b1_rec_concepto_c_12
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_12(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_b1_rec_concepto_c_12_valor_limite
-  funcion: ejecutar_b1_rec_concepto_c_12
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_12(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_b1_rec_concepto_c_12_valor_unitario
-  funcion: ejecutar_b1_rec_concepto_c_12
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_12(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 1
 modulo: Fundamentos y Estructuras de Control

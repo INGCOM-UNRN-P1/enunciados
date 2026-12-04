@@ -3,8 +3,6 @@ Escribir la función complementaria que descifre un mensaje cifrado con el
 Cifrado César, conociendo el desplazamiento. Es la operación inversa al
 ejercicio anterior.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:** Es idéntico al cifrado, pero en lugar de sumar el
@@ -25,35 +23,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Descifrado César
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_b26_descifrado_cesar(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

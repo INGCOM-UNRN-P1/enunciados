@@ -3,8 +3,6 @@ Escribir una función que elimine los caracteres duplicados de una cadena,
 conservando únicamente la primera aparición de cada carácter. La modificación
 puede ser _in-place_.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Estructura de Datos:** Se necesita una forma de registrar los caracteres
@@ -52,35 +50,6 @@ FIN PROCEDIMIENTO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Desduplicador
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_10_b10_desduplicador(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

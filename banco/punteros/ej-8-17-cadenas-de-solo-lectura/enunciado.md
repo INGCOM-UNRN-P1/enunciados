@@ -1,38 +1,7 @@
 Implementar `size_t contar_vocales(const char *str)` que cuente vocales sin
 modificar la cadena.
 
-
-
 ---
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Cadenas de Solo Lectura
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_enas_de_solo_lectura(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

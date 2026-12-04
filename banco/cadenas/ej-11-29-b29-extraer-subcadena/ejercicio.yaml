@@ -25,37 +25,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_29_extraer_subcadena
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Extraer subcadena
-tests_funciones:
-- nombre: test_proc_29_extraer_subcadena_positivo
-  funcion: proc_29_extraer_subcadena
-  codigo: 'int res = proc_29_extraer_subcadena(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_29_extraer_subcadena_cero
-  funcion: proc_29_extraer_subcadena
-  codigo: 'int res = proc_29_extraer_subcadena(0);
-
-    assert(res == 0);'
-- nombre: test_proc_29_extraer_subcadena_negativo
-  funcion: proc_29_extraer_subcadena
-  codigo: 'int res = proc_29_extraer_subcadena(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_29_extraer_subcadena_valor_limite
-  funcion: proc_29_extraer_subcadena
-  codigo: 'int res = proc_29_extraer_subcadena(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_29_extraer_subcadena_valor_unitario
-  funcion: proc_29_extraer_subcadena
-  codigo: 'int res = proc_29_extraer_subcadena(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: procesamiento_texto

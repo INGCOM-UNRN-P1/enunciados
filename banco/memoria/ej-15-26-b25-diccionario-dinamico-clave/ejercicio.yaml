@@ -19,37 +19,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_nario_dinamico_clave
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Diccionario Dinámico Clave-Valor
-tests_funciones:
-- nombre: test_proc_nario_dinamico_clave_positivo
-  funcion: proc_nario_dinamico_clave
-  codigo: 'int res = proc_nario_dinamico_clave(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_nario_dinamico_clave_cero
-  funcion: proc_nario_dinamico_clave
-  codigo: 'int res = proc_nario_dinamico_clave(0);
-
-    assert(res == 0);'
-- nombre: test_proc_nario_dinamico_clave_negativo
-  funcion: proc_nario_dinamico_clave
-  codigo: 'int res = proc_nario_dinamico_clave(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_nario_dinamico_clave_valor_limite
-  funcion: proc_nario_dinamico_clave
-  codigo: 'int res = proc_nario_dinamico_clave(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_nario_dinamico_clave_valor_unitario
-  funcion: proc_nario_dinamico_clave
-  codigo: 'int res = proc_nario_dinamico_clave(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: pilas_y_colas

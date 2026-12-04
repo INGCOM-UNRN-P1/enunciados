@@ -1,7 +1,5 @@
 Crear un programa que cometa use-after-free:
 
-
-
 ```{code-block} c
 :linenos:
 int main()
@@ -15,35 +13,6 @@ int main()
 ```
 
 Ejecutar con Valgrind: `valgrind --leak-check=full ./programa`
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Use After Free
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__8_b8_use_after_free(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

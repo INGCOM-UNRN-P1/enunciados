@@ -2,35 +2,6 @@ Implementar un filtro de "suavizado" o "blur". Para cada elemento de la matriz,
 su nuevo valor será el promedio de sus 8 vecinos y él mismo. Los elementos en
 los bordes requerirán un manejo especial.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Suavizado de matriz (Filtro de caja)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__de_matriz_filtro_de(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.

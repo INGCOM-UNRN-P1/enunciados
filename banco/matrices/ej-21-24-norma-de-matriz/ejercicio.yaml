@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_1_24_norma_de_matriz
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Norma de matriz
-tests_funciones:
-- nombre: test_proc_1_24_norma_de_matriz_positivo
-  funcion: proc_1_24_norma_de_matriz
-  codigo: 'int res = proc_1_24_norma_de_matriz(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_1_24_norma_de_matriz_cero
-  funcion: proc_1_24_norma_de_matriz
-  codigo: 'int res = proc_1_24_norma_de_matriz(0);
-
-    assert(res == 0);'
-- nombre: test_proc_1_24_norma_de_matriz_negativo
-  funcion: proc_1_24_norma_de_matriz
-  codigo: 'int res = proc_1_24_norma_de_matriz(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_1_24_norma_de_matriz_valor_limite
-  funcion: proc_1_24_norma_de_matriz
-  codigo: 'int res = proc_1_24_norma_de_matriz(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_1_24_norma_de_matriz_valor_unitario
-  funcion: proc_1_24_norma_de_matriz
-  codigo: 'int res = proc_1_24_norma_de_matriz(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: matrices_2d

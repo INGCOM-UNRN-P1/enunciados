@@ -18,37 +18,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_ol_de_memoria_simple
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Pool de Memoria Simple
-tests_funciones:
-- nombre: test_proc_ol_de_memoria_simple_positivo
-  funcion: proc_ol_de_memoria_simple
-  codigo: 'int res = proc_ol_de_memoria_simple(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_ol_de_memoria_simple_cero
-  funcion: proc_ol_de_memoria_simple
-  codigo: 'int res = proc_ol_de_memoria_simple(0);
-
-    assert(res == 0);'
-- nombre: test_proc_ol_de_memoria_simple_negativo
-  funcion: proc_ol_de_memoria_simple
-  codigo: 'int res = proc_ol_de_memoria_simple(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_ol_de_memoria_simple_valor_limite
-  funcion: proc_ol_de_memoria_simple
-  codigo: 'int res = proc_ol_de_memoria_simple(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_ol_de_memoria_simple_valor_unitario
-  funcion: proc_ol_de_memoria_simple
-  codigo: 'int res = proc_ol_de_memoria_simple(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: pilas_y_colas

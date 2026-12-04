@@ -105,37 +105,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_11_concatenar_listas
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Concatenar Listas
-tests_funciones:
-- nombre: test_proc_11_concatenar_listas_positivo
-  funcion: proc_11_concatenar_listas
-  codigo: 'int res = proc_11_concatenar_listas(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_11_concatenar_listas_cero
-  funcion: proc_11_concatenar_listas
-  codigo: 'int res = proc_11_concatenar_listas(0);
-
-    assert(res == 0);'
-- nombre: test_proc_11_concatenar_listas_negativo
-  funcion: proc_11_concatenar_listas
-  codigo: 'int res = proc_11_concatenar_listas(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_11_concatenar_listas_valor_limite
-  funcion: proc_11_concatenar_listas
-  codigo: 'int res = proc_11_concatenar_listas(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_11_concatenar_listas_valor_unitario
-  funcion: proc_11_concatenar_listas
-  codigo: 'int res = proc_11_concatenar_listas(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: arboles_binarios

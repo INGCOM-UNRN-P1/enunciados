@@ -2,8 +2,6 @@
 Convertir una cadena que representa un número en formato binario (compuesta de
 '0's y '1's) a su valor entero decimal correspondiente.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:** Recorrer la cadena binaria. Para cada dígito, multiplicar el
@@ -30,35 +28,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Binario a decimal
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_13_binario_a_decimal(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

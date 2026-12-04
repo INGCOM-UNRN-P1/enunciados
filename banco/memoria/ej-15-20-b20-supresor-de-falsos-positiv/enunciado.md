@@ -1,8 +1,6 @@
 Crear un archivo de supresión para Valgrind que ignore leaks conocidos de
 bibliotecas del sistema:
 
-
-
 ```
 {
    leak_ignorado_libc
@@ -13,35 +11,6 @@ bibliotecas del sistema:
 ```
 
 Usar con: `valgrind --suppressions=mi_supresion.supp ./programa`
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Supresor de Falsos Positivos
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_or_de_falsos_positiv(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

@@ -17,38 +17,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_cripto_hash_23
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Cifrado de Bloque en Modo CBC con Vector
-    de Inicialización
-tests_funciones:
-- nombre: test_ejecutar_cripto_hash_23_positivo
-  funcion: ejecutar_cripto_hash_23
-  codigo: 'int res = ejecutar_cripto_hash_23(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_cripto_hash_23_cero
-  funcion: ejecutar_cripto_hash_23
-  codigo: 'int res = ejecutar_cripto_hash_23(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_cripto_hash_23_negativo
-  funcion: ejecutar_cripto_hash_23
-  codigo: 'int res = ejecutar_cripto_hash_23(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_cripto_hash_23_valor_limite
-  funcion: ejecutar_cripto_hash_23
-  codigo: 'int res = ejecutar_cripto_hash_23(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_cripto_hash_23_valor_unitario
-  funcion: ejecutar_cripto_hash_23
-  codigo: 'int res = ejecutar_cripto_hash_23(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 5
 modulo: Ingeniería de Software y Calidad en C

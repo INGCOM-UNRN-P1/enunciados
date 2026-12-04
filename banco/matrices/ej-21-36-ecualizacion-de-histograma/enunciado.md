@@ -1,7 +1,5 @@
 Mejorar el contraste de una imagen mediante ecualización de histograma.
 
-
-
 ``` c
 void ecualizar_histograma(int **imagen, int filas, int cols);
 ```
@@ -10,35 +8,6 @@ void ecualizar_histograma(int **imagen, int filas, int cols);
 1. Calcular histograma
 2. Calcular función de distribución acumulativa (CDF)
 3. Normalizar CDF y aplicar transformación a cada píxel
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Ecualización de Histograma
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_zacion_de_histograma(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

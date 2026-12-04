@@ -3,12 +3,6 @@
 
 #include <malloc.h>
 
-int proc_on_de_overhead_de_ma(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main()
 {
     size_t tamaños[] = {1, 8, 16, 32, 64, 100, 128, 256, 512, 1024};

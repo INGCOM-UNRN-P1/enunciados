@@ -19,37 +19,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: proc_4_maquina_de_estados
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Máquina de estados
-tests_funciones:
-- nombre: test_proc_4_maquina_de_estados_positivo
-  funcion: proc_4_maquina_de_estados
-  codigo: 'int res = proc_4_maquina_de_estados(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_4_maquina_de_estados_cero
-  funcion: proc_4_maquina_de_estados
-  codigo: 'int res = proc_4_maquina_de_estados(0);
-
-    assert(res == 0);'
-- nombre: test_proc_4_maquina_de_estados_negativo
-  funcion: proc_4_maquina_de_estados
-  codigo: 'int res = proc_4_maquina_de_estados(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_4_maquina_de_estados_valor_limite
-  funcion: proc_4_maquina_de_estados
-  codigo: 'int res = proc_4_maquina_de_estados(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_4_maquina_de_estados_valor_unitario
-  funcion: proc_4_maquina_de_estados
-  codigo: 'int res = proc_4_maquina_de_estados(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: mapeo_estados

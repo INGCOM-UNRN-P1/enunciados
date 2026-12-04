@@ -5,13 +5,6 @@
 #include <stdint.h>
 #include <stdio.h>
 
-
-int ejecutar_cripto_hash_16(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void) {
     uint32_t valor = 0;
     if (scanf("%u", &valor) == 1) {

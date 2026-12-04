@@ -4,13 +4,6 @@
  */
 #include <stdio.h>
 
-
-int ejecutar_skip_list_15(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void) {
     int nivel = 0, saltos = 0;
     if (scanf("%d %d", &nivel, &saltos) == 2) {

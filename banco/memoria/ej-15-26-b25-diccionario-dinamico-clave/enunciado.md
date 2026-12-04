@@ -3,35 +3,6 @@ Implementar una estructura de diccionario asociativo en memoria dinámica basada
 - Duplicar dinámicamente las cadenas de texto correspondientes a las claves
 - Liberar cada cadena individual y el arreglo principal al destruir la estructura
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Diccionario Dinámico Clave-Valor
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_nario_dinamico_clave(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.

@@ -9,43 +9,12 @@ double precio)` que:
 Implementar también `void destruir_producto(struct producto_t** ptr_producto)`
 que libere toda la memoria y ponga el puntero en `NULL`.
 
-
-
 :::{tip} Buena Práctica
 
 Aquí aplica la regla de {ref}`0x3002h`: siempre poner punteros en `NULL` después
 de liberar para evitar dangling pointers.
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Inicialización Consistente
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_lizacion_consistente(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

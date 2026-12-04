@@ -2,8 +2,6 @@ Escribir un programa que mida el overhead de `malloc` comparando el tamaño
 solicitado vs. el espacio realmente consumido (usando herramientas como
 `malloc_usable_size` en glibc):
 
-
-
 ```{code-block} c
 :linenos:
 #include <malloc.h>
@@ -22,35 +20,6 @@ int main()
     return 0;
 }
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Medición de Overhead de malloc
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_on_de_overhead_de_ma(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

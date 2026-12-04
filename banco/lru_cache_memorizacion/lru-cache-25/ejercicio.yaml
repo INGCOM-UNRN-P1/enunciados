@@ -17,38 +17,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_lru_cache_25
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Algoritmo de Caché ARC Adaptive Replacement
-    Cache
-tests_funciones:
-- nombre: test_ejecutar_lru_cache_25_positivo
-  funcion: ejecutar_lru_cache_25
-  codigo: 'int res = ejecutar_lru_cache_25(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_lru_cache_25_cero
-  funcion: ejecutar_lru_cache_25
-  codigo: 'int res = ejecutar_lru_cache_25(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_lru_cache_25_negativo
-  funcion: ejecutar_lru_cache_25
-  codigo: 'int res = ejecutar_lru_cache_25(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_lru_cache_25_valor_limite
-  funcion: ejecutar_lru_cache_25
-  codigo: 'int res = ejecutar_lru_cache_25(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_lru_cache_25_valor_unitario
-  funcion: ejecutar_lru_cache_25
-  codigo: 'int res = ejecutar_lru_cache_25(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

@@ -2,8 +2,6 @@
 Implementar su propia versión de la función `strcasecmp`, que compara dos
 cadenas sin diferenciar entre mayúsculas y minúsculas.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:**
@@ -36,35 +34,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Comparación de cadenas (Ignorando mayúsculas)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_acion_de_cadenas_ign(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

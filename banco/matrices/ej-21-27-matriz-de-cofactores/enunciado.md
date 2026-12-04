@@ -1,7 +1,5 @@
 Calcular la matriz de cofactores para una matriz cuadrada.
 
-
-
 ``` c
 double **matriz_cofactores(double **matriz, int n);
 ```
@@ -9,35 +7,6 @@ double **matriz_cofactores(double **matriz, int n);
 El cofactor $C_{ij}$ se calcula como: $C_{ij} = (-1)^{i+j} M_{ij}$ donde
 $M_{ij}$ es el menor de la matriz (determinante de la submatriz obtenida
 eliminando fila $i$ y columna $j$).
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Matriz de cofactores
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_matriz_de_cofactores(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

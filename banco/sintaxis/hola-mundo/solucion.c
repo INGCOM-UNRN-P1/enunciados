@@ -9,13 +9,6 @@ catedra_p1
 
 #include <stdio.h>
 
-
-int ejecutar_hola_mundo(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void)
 {
     printf("Hola, mundo!\n");

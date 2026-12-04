@@ -18,37 +18,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_corrido_con_punteros
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Recorrido con Punteros
-tests_funciones:
-- nombre: test_proc_corrido_con_punteros_positivo
-  funcion: proc_corrido_con_punteros
-  codigo: 'int res = proc_corrido_con_punteros(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_corrido_con_punteros_cero
-  funcion: proc_corrido_con_punteros
-  codigo: 'int res = proc_corrido_con_punteros(0);
-
-    assert(res == 0);'
-- nombre: test_proc_corrido_con_punteros_negativo
-  funcion: proc_corrido_con_punteros
-  codigo: 'int res = proc_corrido_con_punteros(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_corrido_con_punteros_valor_limite
-  funcion: proc_corrido_con_punteros
-  codigo: 'int res = proc_corrido_con_punteros(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_corrido_con_punteros_valor_unitario
-  funcion: proc_corrido_con_punteros
-  codigo: 'int res = proc_corrido_con_punteros(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: recorrido

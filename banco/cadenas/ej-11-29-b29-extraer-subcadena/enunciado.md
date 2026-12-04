@@ -3,8 +3,6 @@ Crear una función que extraiga una porción de una cadena. La función debe
 recibir la cadena original, una posición de inicio y una longitud, y devolver
 una nueva cadena con la subcadena extraída.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Memoria:** La función debe reservar memoria para la nueva cadena.
@@ -34,35 +32,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Extraer subcadena
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_29_extraer_subcadena(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

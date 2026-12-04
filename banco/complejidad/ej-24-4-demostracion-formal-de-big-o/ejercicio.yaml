@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_cion_formal_de_big_o
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Demostración Formal de Big-O
-tests_funciones:
-- nombre: test_proc_cion_formal_de_big_o_positivo
-  funcion: proc_cion_formal_de_big_o
-  codigo: 'int res = proc_cion_formal_de_big_o(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_cion_formal_de_big_o_cero
-  funcion: proc_cion_formal_de_big_o
-  codigo: 'int res = proc_cion_formal_de_big_o(0);
-
-    assert(res == 0);'
-- nombre: test_proc_cion_formal_de_big_o_negativo
-  funcion: proc_cion_formal_de_big_o
-  codigo: 'int res = proc_cion_formal_de_big_o(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_cion_formal_de_big_o_valor_limite
-  funcion: proc_cion_formal_de_big_o
-  codigo: 'int res = proc_cion_formal_de_big_o(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_cion_formal_de_big_o_valor_unitario
-  funcion: proc_cion_formal_de_big_o
-  codigo: 'int res = proc_cion_formal_de_big_o(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: big_o

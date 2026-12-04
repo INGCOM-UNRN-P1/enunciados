@@ -25,8 +25,6 @@ Matriz (2x3):
 
 ::::
 
-
-
 :::{mermaid}
 flowchart TD
     A["Inicio"] --> B["fila = 0"]
@@ -42,35 +40,6 @@ flowchart TD
     J --> C
     C -- No --> K["Fin"]
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Mostrar matriz
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__21_1_mostrar_matriz(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

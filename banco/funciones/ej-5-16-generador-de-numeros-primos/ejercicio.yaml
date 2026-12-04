@@ -10,32 +10,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: resolver_generador_de_n_meros_primos
-  retorno: int
-  parametros: int n
-  descripcion: Lógica de Generador de Números Primos
-tests_funciones:
-- nombre: test_resolver_generador_de_n_meros_primos_positivo
-  funcion: resolver_generador_de_n_meros_primos
-  codigo: 'int res = resolver_generador_de_n_meros_primos(5);
-
-    assert(res >= 0 || res == 10);'
-- nombre: test_resolver_generador_de_n_meros_primos_cero
-  funcion: resolver_generador_de_n_meros_primos
-  codigo: 'int res = resolver_generador_de_n_meros_primos(0);
-
-    assert(res == 0 || res >= 0);'
-- nombre: test_resolver_generador_de_n_meros_primos_negativo
-  funcion: resolver_generador_de_n_meros_primos
-  codigo: 'int res = resolver_generador_de_n_meros_primos(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_resolver_generador_de_n_meros_primos_limite
-  funcion: resolver_generador_de_n_meros_primos
-  codigo: 'int res = resolver_generador_de_n_meros_primos(100);
-
-    assert(res >= 0 || res == 200);'
 unidad: 1
 modulo: Fundamentos y Estructuras de Control
 subtema: teoria_numeros

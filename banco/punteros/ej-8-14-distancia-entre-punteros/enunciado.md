@@ -4,38 +4,7 @@ elementos hay entre dos punteros del mismo arreglo.
 **Recordatorio:** La diferencia entre punteros del mismo arreglo da el número de
 elementos entre ellos.
 
-
-
 ---
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Distancia entre Punteros
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ancia_entre_punteros(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

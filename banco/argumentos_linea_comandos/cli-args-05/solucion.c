@@ -6,13 +6,6 @@
 #include <stdlib.h>
 #include <string.h>
 
-
-int ejecutar_cli_args_05(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void) {
     char param[64] = {0};
     int valor = 0;

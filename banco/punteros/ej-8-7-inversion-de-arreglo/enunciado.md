@@ -1,38 +1,7 @@
 Implementar `void invertir(int *inicio, int *fin)`. Se intercambia `*inicio` con
 `*fin` y se avanza `inicio` y retrocede `fin` hasta que se crucen.
 
-
-
 ---
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Inversión de arreglo
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_inversion_de_arreglo(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

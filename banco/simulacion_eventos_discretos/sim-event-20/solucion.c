@@ -4,13 +4,6 @@
  */
 #include <stdio.h>
 
-
-int ejecutar_sim_event_20(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void) {
     int ticks = 0;
     if (scanf("%d", &ticks) == 1) {

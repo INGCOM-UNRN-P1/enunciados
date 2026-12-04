@@ -1,6 +1,5 @@
 Dada:
 
-
 ``` c
 typedef struct
 {
@@ -17,35 +16,6 @@ inicialice la estructura, reservando memoria para el nombre con `strdup` o
 libere la memoria del nombre.
 
 ---
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Estructura con Punteros
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ructura_con_punteros(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

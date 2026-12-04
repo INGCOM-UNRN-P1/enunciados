@@ -8,13 +8,6 @@ INGCOM-UNRN-P1
 
 #include <stdio.h>
 
-
-int ejecutar_pares_en_rango(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void)
 {
     int rango_inicio = 0;

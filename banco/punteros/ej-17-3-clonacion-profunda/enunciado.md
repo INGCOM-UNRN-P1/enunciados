@@ -1,43 +1,12 @@
 Implementar una función que cree una copia completamente independiente de una
 persona:
 
-
-
 ``` c
 persona_t *persona_clonar(const persona_t *original);
 ```
 
 La copia debe tener su propia memoria asignada para `nombre` y `apellido`, no
 compartir punteros con el original.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Clonación Profunda
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_3_clonacion_profunda(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

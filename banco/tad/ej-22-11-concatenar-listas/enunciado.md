@@ -1,8 +1,6 @@
 Desarrollar una función que anexe de forma destructiva todos los elementos de la
 segunda lista al final de la primera.
 
-
-
 ``` c
 void lista_concatenar(lista_t *destino, lista_t *origen);
 ```
@@ -19,8 +17,6 @@ Implementá un contador simple con:
 - `contador.c`: definición completa `struct contador { int valor; };`
 - Mantené valor privado, solo accesible por funciones
 
-
-
 ---
 
 Implementá pila con array estático de tamaño fijo:
@@ -35,8 +31,6 @@ Implementá pila con array estático de tamaño fijo:
 - Estructura interna: `int *datos; int tope; int capacidad;`
 - `apilar` verifica que no esté llena
 - `desapilar` y `ver_tope` retornan `false` si está vacía
-
-
 
 ---
 
@@ -54,8 +48,6 @@ Implementá cola FIFO con lista enlazada:
 - `encolar` agrega al final
 - `desencolar` quita del frente
 
-
-
 ---
 
 Implementá lista enlazada simple:
@@ -70,8 +62,6 @@ Implementá lista enlazada simple:
 **Orientación:**
 - Mantené puntero a primero y último para inserción eficiente
 - Mantené contador de tamaño
-
-
 
 ---
 
@@ -90,8 +80,6 @@ Implementá conjunto sin elementos repetidos:
 - `agregar` solo inserta si no existe
 - Operaciones de conjuntos crean nuevos conjuntos
 
-
-
 ---
 
 Implementá diccionario clave-valor (strings a enteros):
@@ -108,8 +96,6 @@ Implementá diccionario clave-valor (strings a enteros):
 - Duplicá claves con `strdup` (o `malloc + strcpy`)
 - Liberá claves al eliminar/destruir
 
-
-
 ---
 
 Pila que almacena `void *` (cualquier tipo):
@@ -123,8 +109,6 @@ Pila que almacena `void *` (cualquier tipo):
 - Usuario pasa callback para destruir datos si son dinámicos
 - Usuario responsable de castear datos al tipo correcto
 
-
-
 ---
 
 Cola donde elementos con mayor prioridad salen primero:
@@ -137,8 +121,6 @@ Cola donde elementos con mayor prioridad salen primero:
 - Implementá con heap binario (array)
 - Mantené invariante de heap al insertar/extraer
 - Prioridad mayor = sube en el heap
-
-
 
 ---
 
@@ -156,8 +138,6 @@ ABB con operaciones estándar:
 - Eliminación: 3 casos (sin hijos, 1 hijo, 2 hijos)
 - Recorrido inorden: izquierdo, raíz, derecho
 
-
-
 ---
 
 Grafo dirigido con listas de adyacencia:
@@ -172,8 +152,6 @@ Grafo dirigido con listas de adyacencia:
 - Validá índices de vértices
 - `obtener_vecinos` retorna array dinámico (caller libera)
 
-
-
 ---
 
 Matriz que solo almacena elementos no cero:
@@ -186,8 +164,6 @@ Matriz que solo almacena elementos no cero:
 - Usá hash o lista de triplas `(fila, col, valor)`
 - Solo almacená valores != 0
 - `obtener` retorna 0 si no está almacenado
-
-
 
 ---
 
@@ -204,8 +180,6 @@ String que crece automáticamente:
 - Internamente: `char *datos; size_t longitud; size_t capacidad;`
 - Redimensioná automáticamente con `realloc`
 
-
-
 ---
 
 Hash table con manejo de colisiones:
@@ -219,8 +193,6 @@ Hash table con manejo de colisiones:
 - Encadenamiento para colisiones
 - Redimensioná cuando factor de carga > 0.75
 - Función hash: suma de caracteres módulo tamaño
-
-
 
 ---
 
@@ -237,8 +209,6 @@ Buffer circular para comunicación productor-consumidor:
 - Cuando `fin` alcanza `capacidad`, vuelve a 0
 - Lleno cuando `(fin + 1) % capacidad == inicio`
 
-
-
 ---
 
 Iterador externo para lista:
@@ -253,8 +223,6 @@ Iterador externo para lista:
 - `siguiente` avanza y retorna valor
 - Permite recorrer sin exponer estructura interna
 
-
-
 ---
 
 Árbol auto-balanceado:
@@ -266,8 +234,6 @@ Iterador externo para lista:
 - Factor de balance = altura(izq) - altura(der)
 - Balance en rango [-1, 1]
 - 4 tipos de rotación: LL, RR, LR, RL
-
-
 
 ---
 
@@ -283,8 +249,6 @@ Heap binario genérico:
 - `insertar`: añadir al final, subir (heapify-up)
 - `extraer`: quitar raíz, poner último, bajar (heapify-down)
 
-
-
 ---
 
 Cache con política Least Recently Used:
@@ -298,8 +262,6 @@ Cache con política Least Recently Used:
 - `obtener` mueve elemento al frente (más reciente)
 - Al insertar con capacidad llena, elimina último (menos reciente)
 
-
-
 ---
 
 Permite elementos repetidos con conteo:
@@ -312,8 +274,6 @@ Permite elementos repetidos con conteo:
 **Orientación:**
 - Hash de elemento a contador
 - Permite múltiples copias del mismo elemento
-
-
 
 ---
 
@@ -335,8 +295,6 @@ Operaciones:
 - TADs se componen entre sí
 - `sistema_t` orquesta todas las operaciones
 - Manejo robusto de errores
-
-
 
 ---
 
@@ -375,40 +333,12 @@ gcc pila.o test_pila.o -o test_pila
 Estas consignas cubren el diseño e implementación de TADs desde básicos hasta
 complejos, enfatizando encapsulamiento, modularidad y reutilización.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Concatenar Listas
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_11_concatenar_listas(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Valor positivo
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Valor cero o negativo
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.
 2. **Gestión de memoria:** Toda memoria solicitada mediante `malloc`/`calloc` debe ser validada y eventualmente liberada con `free`.
 3. **Casos vacíos o neutros:** Contemplar adecuadamente entradas con longitud cero o valores neutros según corresponda.
+
 ### 🎯 Criterios de Aceptación
 
 - [ ] El código compila limpiamente bajo estándar C11 sin warnings con flags estrictos (`-Wall -Wextra -Werror`).

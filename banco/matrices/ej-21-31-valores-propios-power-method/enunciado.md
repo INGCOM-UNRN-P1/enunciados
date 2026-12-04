@@ -1,8 +1,6 @@
 Implementar el método de la potencia para calcular el valor propio dominante de
 una matriz.
 
-
-
 ``` c
 double valor_propio_dominante(double **matriz, int n, double tolerancia);
 ```
@@ -11,35 +9,6 @@ double valor_propio_dominante(double **matriz, int n, double tolerancia);
 1. Comenzar con vector aleatorio $v$
 2. Iterar: $v_{k+1} = \frac{Av_k}{||Av_k||}$
 3. El valor propio es $\lambda = v^T A v$
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Valores propios (Power Method)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_propios_power_method(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

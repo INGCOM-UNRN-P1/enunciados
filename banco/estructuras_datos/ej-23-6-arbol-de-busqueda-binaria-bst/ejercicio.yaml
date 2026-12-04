@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_busqueda_binaria_bst
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Árbol de Búsqueda Binaria (BST)
-tests_funciones:
-- nombre: test_proc_busqueda_binaria_bst_positivo
-  funcion: proc_busqueda_binaria_bst
-  codigo: 'int res = proc_busqueda_binaria_bst(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_busqueda_binaria_bst_cero
-  funcion: proc_busqueda_binaria_bst
-  codigo: 'int res = proc_busqueda_binaria_bst(0);
-
-    assert(res == 0);'
-- nombre: test_proc_busqueda_binaria_bst_negativo
-  funcion: proc_busqueda_binaria_bst
-  codigo: 'int res = proc_busqueda_binaria_bst(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_busqueda_binaria_bst_valor_limite
-  funcion: proc_busqueda_binaria_bst
-  codigo: 'int res = proc_busqueda_binaria_bst(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_busqueda_binaria_bst_valor_unitario
-  funcion: proc_busqueda_binaria_bst
-  codigo: 'int res = proc_busqueda_binaria_bst(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: arboles_binarios

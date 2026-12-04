@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_2_insercion_al_final
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Inserción al Final
-tests_funciones:
-- nombre: test_proc_2_insercion_al_final_positivo
-  funcion: proc_2_insercion_al_final
-  codigo: 'int res = proc_2_insercion_al_final(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_2_insercion_al_final_cero
-  funcion: proc_2_insercion_al_final
-  codigo: 'int res = proc_2_insercion_al_final(0);
-
-    assert(res == 0);'
-- nombre: test_proc_2_insercion_al_final_negativo
-  funcion: proc_2_insercion_al_final
-  codigo: 'int res = proc_2_insercion_al_final(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_2_insercion_al_final_valor_limite
-  funcion: proc_2_insercion_al_final
-  codigo: 'int res = proc_2_insercion_al_final(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_2_insercion_al_final_valor_unitario
-  funcion: proc_2_insercion_al_final
-  codigo: 'int res = proc_2_insercion_al_final(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: arboles_binarios

@@ -1,7 +1,6 @@
 Demostrar el problema de punteros sin inicializar y cómo evitarlo siempre
 inicializando en `NULL`:
 
-
 ``` c
 int *p = NULL; // Buena práctica
 // vs
@@ -15,8 +14,6 @@ Implementá `void intercambiar(int *a, int *b)` que intercambie dos valores.
 - Desreferenciá con `*a` para acceder al valor
 - En `main`, mostrá valores antes y después
 
-
-
 ---
 
 Implementá `int *mayor(int *a, int *b)` que retorne puntero al mayor de dos
@@ -26,8 +23,6 @@ números.
 - Compará `*a` y `*b`
 - Retorná el puntero apropiado
 - En `main`, desreferenciá el resultado para mostrar el valor
-
-
 
 ---
 
@@ -40,8 +35,6 @@ Implementá `void dividir(int dividendo, int divisor, int *cociente, int
 - `*resto = dividendo % divisor;`
 - Verificá que divisor != 0
 
-
-
 ---
 
 Implementá `void estadisticas(int arr[], int n, int *min, int *max, double
@@ -51,8 +44,6 @@ Implementá `void estadisticas(int arr[], int n, int *min, int *max, double
 - Recorré el array para encontrar mínimo y máximo
 - Calculá promedio
 - Almacená resultados en las direcciones apuntadas
-
-
 
 ---
 
@@ -64,8 +55,6 @@ elemento del medio.
 - Si n es par: retorna `&arr[n/2 - 1]` (o el que prefieras)
 - En `main`, modificá el elemento usando el puntero retornado
 
-
-
 ---
 
 Implementá `int suma_array(int *arr, int n)` usando **aritmética de punteros**.
@@ -76,8 +65,6 @@ Implementá `int suma_array(int *arr, int n)` usando **aritmética de punteros**
 - Incrementá el puntero: `arr++` para avanzar
 - Recorré: `for (int *p = arr; p < arr + n; p++)`
 
-
-
 ---
 
 Implementá `void invertir(int *arr, int n)` usando dos punteros.
@@ -87,8 +74,6 @@ Implementá `void invertir(int *arr, int n)` usando dos punteros.
 - Puntero `fin` apunta al último
 - Intercambiá valores y mové punteros hacia el centro
 - Detené cuando `inicio >= fin`
-
-
 
 ---
 
@@ -101,8 +86,6 @@ elemento encontrado o NULL.
 - Si no lo encontrás, retorná NULL
 - En `main`, verificá NULL antes de desreferenciar
 
-
-
 ---
 
 Implementá `void copiar_string(char *dest, const char *src)` usando punteros.
@@ -113,8 +96,6 @@ Implementá `void copiar_string(char *dest, const char *src)` usando punteros.
 - Usá `const` para src (no debe modificarse)
 - **Cuidado:** asumí que dest tiene espacio suficiente
 
-
-
 ---
 
 Implementá `int longitud_string(const char *str)` usando punteros.
@@ -124,8 +105,6 @@ Implementá `int longitud_string(const char *str)` usando punteros.
 - Versión 1: `while (*str++) count++;`
 - Versión 2: `return str_fin - str_inicio;` (aritmética de punteros)
 
-
-
 ---
 
 Implementá `void concatenar(char *dest, const char *src)` usando punteros.
@@ -134,8 +113,6 @@ Implementá `void concatenar(char *dest, const char *src)` usando punteros.
 - Avanzá `dest` hasta '\0'
 - Copiá `src` desde esa posición
 - Asegurate de copiar el '\0' final
-
-
 
 ---
 
@@ -148,8 +125,6 @@ punteros.
 - Detené al encontrar diferencia o '\0'
 - Retorná `*s1 - *s2` en el primer carácter diferente
 
-
-
 ---
 
 Implementá `char *buscar_subcadena(const char *texto, const char *patron)`.
@@ -159,8 +134,6 @@ Implementá `char *buscar_subcadena(const char *texto, const char *patron)`.
 - Retorná NULL si no se encuentra
 - Compará subcadenas en cada posición
 
-
-
 ---
 
 Implementá `void eliminar_espacios(char *str)` que elimine espacios in-place.
@@ -169,8 +142,6 @@ Implementá `void eliminar_espacios(char *str)` que elimine espacios in-place.
 - Usá dos punteros: uno para leer, otro para escribir
 - Copiá solo caracteres no-espacio
 - Terminá con '\0'
-
-
 
 ---
 
@@ -184,8 +155,6 @@ Implementá funciones para trabajar con matriz dinámica (`int **matriz`):
 - Verificá cada `malloc`
 - `liberar_matriz`: libera filas primero, luego el array de punteros
 
-
-
 ---
 
 Implementá `void rotar_izquierda(int *arr, int n, int k)` usando punteros.
@@ -197,8 +166,6 @@ Implementá `void rotar_izquierda(int *arr, int n, int k)` usando punteros.
 - Colocá los guardados al final
 - Optimización: `k = k % n`
 
-
-
 ---
 
 Implementá `void transponer(int **matriz, int filas, int cols, int
@@ -209,8 +176,6 @@ Implementá `void transponer(int **matriz, int filas, int cols, int
 - `resultado[j][i] = matriz[i][j]`
 - Usá triple puntero para modificar puntero en función llamadora
 
-
-
 ---
 
 Implementá `void ordenar(int *arr, int n, int (*comparar)(int, int))`.
@@ -220,8 +185,6 @@ Implementá `void ordenar(int *arr, int n, int (*comparar)(int, int))`.
 - La función comparadora retorna: <0 si a<b, 0 si iguales, >0 si a>b
 - Implementá bubble sort usando la función comparadora
 - En `main`, pasá funciones para orden ascendente/descendente
-
-
 
 ---
 
@@ -235,11 +198,9 @@ Implementá funciones para manipular secuencias de enteros usando exclusivamente
 - No uses corchetes `[]` dentro de las funciones de manipulación
 - Actualizá `*pos_pivote` con la dirección final de división
 
-
 ---
 
 Implementá un parser que procese argumentos de línea de comandos con flags:
-
 
 ```
 ./programa -n 100 -s "texto" -v
@@ -253,7 +214,6 @@ Implementá un parser que procese argumentos de línea de comandos con flags:
 - Manejá flags booleanos (presencia indica true)
 
 ---
-
 
 :::{danger} Peligros Comunes con Punteros
 
@@ -274,39 +234,9 @@ Implementá un parser que procese argumentos de línea de comandos con flags:
 
 :::
 
-
 Estas consignas cubren conceptos fundamentales y avanzados de punteros:
 aritmética, paso por referencia, punteros a funciones, estructuras dinámicas, y
 gestión de memoria.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Inicialización de Punteros
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_lizacion_de_punteros(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

@@ -28,7 +28,6 @@ int busqueda_lineal(const int arreglo[], size_t tamano, int buscado);
 int proc_busqueda_de_elemento(int val);
 ```
 
-
 :::{tip} Ejemplos de ejecución
 :class: dropdown
 
@@ -67,7 +66,6 @@ Con el arreglo de trabajo `{4, -2, 7, 0, -2, 9}` (índices `0` a `5`):
 
 :::
 
-
 :::{tip} Ayuda (pseudocódigo)
 :class: dropdown
 ```{code-block} pseudocode
@@ -85,35 +83,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Búsqueda de elemento
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_busqueda_de_elemento(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

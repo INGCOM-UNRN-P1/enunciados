@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__manhattan_y_euclidi
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Distancias Manhattan y Euclidiana Todo-en-Uno
-tests_funciones:
-- nombre: test_proc__manhattan_y_euclidi_positivo
-  funcion: proc__manhattan_y_euclidi
-  codigo: 'int res = proc__manhattan_y_euclidi(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__manhattan_y_euclidi_cero
-  funcion: proc__manhattan_y_euclidi
-  codigo: 'int res = proc__manhattan_y_euclidi(0);
-
-    assert(res == 0);'
-- nombre: test_proc__manhattan_y_euclidi_negativo
-  funcion: proc__manhattan_y_euclidi
-  codigo: 'int res = proc__manhattan_y_euclidi(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__manhattan_y_euclidi_valor_limite
-  funcion: proc__manhattan_y_euclidi
-  codigo: 'int res = proc__manhattan_y_euclidi(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__manhattan_y_euclidi_valor_unitario
-  funcion: proc__manhattan_y_euclidi
-  codigo: 'int res = proc__manhattan_y_euclidi(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 5
 modulo: Ingeniería de Software y Calidad en C
 subtema: clean_code

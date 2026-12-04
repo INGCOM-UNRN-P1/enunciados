@@ -3,8 +3,6 @@ Crear una función que verifique si una cadena tiene un formato de correo
 electrónico básico. No busca ser exhaustiva (lo cual es muy complejo), sino
 validar una estructura mínima.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Reglas Mínimas:**
@@ -42,35 +40,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Validación de email (Simple)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_cion_de_email_simple(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

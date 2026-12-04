@@ -2,7 +2,6 @@ Leer un archivo en formato CSV (valores separados por comas) que contiene datos
 de estudiantes (ej. `nombre,nota1,nota2`). Calcular el promedio de una columna
 numérica específica (ej. la segunda columna de notas) e imprimir el resultado.
 
-
 Creá un archivo de texto y escribí "Hola, archivo!" en él.
 
 **Orientación:**
@@ -10,8 +9,6 @@ Creá un archivo de texto y escribí "Hola, archivo!" en él.
 - Verificá: `if (fp == NULL) { perror("Error"); return 1; }`
 - Escribí: `fprintf(fp, "Hola, archivo!\n");`
 - Cerrá: `fclose(fp);`
-
-
 
 ---
 
@@ -23,8 +20,6 @@ Leé y mostrá todo el contenido de un archivo de texto.
 - Mientras no sea EOF: `while (fgets(...) != NULL)`
 - Mostrá cada línea en stdout
 
-
-
 ---
 
 Contá cuántas líneas tiene un archivo de texto.
@@ -33,8 +28,6 @@ Contá cuántas líneas tiene un archivo de texto.
 - Leé carácter por carácter con `fgetc`
 - Contador de saltos de línea: `if (c == '\n') lineas++;`
 - Considerá última línea sin '\n' al final
-
-
 
 ---
 
@@ -47,8 +40,6 @@ Copiá el contenido de un archivo a otro.
 - Escribí en destino con `fputc`
 - Cerrá ambos archivos
 
-
-
 ---
 
 Contá la cantidad de palabras en un archivo de texto.
@@ -58,8 +49,6 @@ Contá la cantidad de palabras en un archivo de texto.
 - Estado: dentro/fuera de palabra
 - Al encontrar espacio después de no-espacio: incrementar contador
 - Usá `isspace()` de `<ctype.h>`
-
-
 
 ---
 
@@ -71,8 +60,6 @@ Agregá texto al final de un archivo existente sin sobrescribir.
 - Todo lo que escribas se agrega al final
 - Si el archivo no existe, se crea
 
-
-
 ---
 
 Buscá si una palabra específica existe en un archivo y mostrá la línea.
@@ -82,8 +69,6 @@ Buscá si una palabra específica existe en un archivo y mostrá la línea.
 - Usá `strstr(linea, palabra)` para buscar
 - Si `strstr` no retorna NULL: palabra encontrada
 - Mostrá número de línea y contenido
-
-
 
 ---
 
@@ -95,8 +80,6 @@ Calculá: líneas, palabras, caracteres y bytes de un archivo.
 - Recorré el archivo completo
 - Para bytes: `ftell(fp)` al final, o contar en lectura
 
-
-
 ---
 
 Leé un archivo y escribí sus líneas en orden inverso en otro archivo.
@@ -106,14 +89,11 @@ Leé un archivo y escribí sus líneas en orden inverso en otro archivo.
 - Opción 2: Leé dos veces (primera cuenta líneas, segunda lee y posiciona)
 - Recordá liberar memoria dinámica
 
-
-
 ---
 
 Leé un archivo CSV con datos de personas y cargá en array de estructuras.
 
 **Formato CSV:**
-
 
 ```
 Juan,Perez,25
@@ -139,8 +119,6 @@ ordenados.
 - Avanzá el archivo del que se tomó el número
 - Cuando uno se acabe, copiá el resto del otro
 
-
-
 ---
 
 Reemplazá todas las ocurrencias de una palabra por otra en un archivo.
@@ -152,8 +130,6 @@ Reemplazá todas las ocurrencias de una palabra por otra en un archivo.
 - Escribí en archivo temporal
 - Al final: renombrá temporal al original
 
-
-
 ---
 
 Escribí un array de enteros en un archivo binario.
@@ -162,8 +138,6 @@ Escribí un array de enteros en un archivo binario.
 - Modo "wb" (write binary)
 - `fwrite(array, sizeof(int), cantidad, fp)`
 - Verificá cantidad escrita: `size_t escritos = fwrite(...)`
-
-
 
 ---
 
@@ -174,8 +148,6 @@ Leé enteros de un archivo binario y mostralos.
 - `fread(array, sizeof(int), cantidad, fp)`
 - Leé hasta EOF: `while (fread(&num, sizeof(int), 1, fp) == 1)`
 
-
-
 ---
 
 Guardá y leé array de estructuras en archivo binario.
@@ -185,8 +157,6 @@ Guardá y leé array de estructuras en archivo binario.
 - `fread(&persona, sizeof(persona_t), 1, fp)`
 - Escribí todo el array: `fwrite(array, sizeof(persona_t), n, fp)`
 - **Cuidado:** Punteros dentro de structs no se serializan bien
-
-
 
 ---
 
@@ -199,8 +169,6 @@ registros.
 - `ftell(fp)` para obtener posición actual
 - Marcá registros eliminados con flag en lugar de borrar físicamente
 
-
-
 ---
 
 Implementá sistema de logging que agregue eventos con timestamp a un archivo.
@@ -211,8 +179,6 @@ Implementá sistema de logging que agregue eventos con timestamp a un archivo.
 - Timestamp: `time()` y `strftime()`
 - Niveles: INFO, WARNING, ERROR
 - Función: `void log_evento(const char *nivel, const char *msg)`
-
-
 
 ---
 
@@ -227,8 +193,6 @@ como `<contador><carácter>`.
 - Escribí contador + carácter en salida
 - Descompresión: leé contador, repetí carácter esas veces
 
-
-
 ---
 
 Creá un índice de palabras con sus posiciones (número de línea) en el archivo.
@@ -238,8 +202,6 @@ Creá un índice de palabras con sus posiciones (número de línea) en el archiv
 - Leé archivo, parseá palabras
 - Para cada palabra: agregá número de línea actual a su lista
 - Escribí índice ordenado en archivo de salida
-
-
 
 ---
 
@@ -253,44 +215,14 @@ archivos.
 - Si difieren: mostrá número de línea y contenido de ambas
 - Manejá archivos de diferente longitud
 
-
-
 ---
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Archivos CSV - Promedio de Columna
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_sv_promedio_de_colum(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.
 2. **Acceso a archivos:** Verificar que los punteros `FILE*` retornados por `fopen` sean distintos de `NULL` antes de operar.
 3. **Casos vacíos o neutros:** Contemplar adecuadamente entradas con longitud cero o valores neutros según corresponda.
+
 ### 🎯 Criterios de Aceptación
 
 - [ ] El código compila limpiamente bajo estándar C11 sin warnings con flags estrictos (`-Wall -Wextra -Werror`).

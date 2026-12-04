@@ -2,38 +2,7 @@ Implementar una función que reciba un arreglo plano (`int*`) de tamaño $N \tim
 M$ y retorne una estructura de punteros a filas (`int**`) que permita acceder al
 mismo usando la notación `matriz[i][j]`.
 
-
-
 ---
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Conversión de Array Plano a Matriz
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__de_array_plano_a_ma(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

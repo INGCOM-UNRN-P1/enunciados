@@ -1,41 +1,10 @@
 Implementar funciones para crear y liberar una matriz dentada donde cada fila se
 aloja como un bloque independiente.
 
-
-
 ``` c
 int **crear_matriz_dentada(size_t filas, size_t columnas);
 void liberar_matriz_dentada(int ***ptr_matriz, size_t filas);
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Matriz Dentada (Array de Punteros)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_tada_array_de_punter(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

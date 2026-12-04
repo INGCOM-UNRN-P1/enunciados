@@ -8,13 +8,6 @@ catedra_p1
 
 #include <stdio.h>
 
-
-int ejecutar_secuencia_ascendente(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void)
 {
     int n = 0;

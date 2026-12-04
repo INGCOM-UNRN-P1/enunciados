@@ -3,8 +3,6 @@ Implementar el Cifrado César, un tipo de cifrado por sustitución en el que cad
 letra en el texto original es reemplazada por una letra un número fijo de
 posiciones más adelante en el alfabeto, de forma circular.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso:**
@@ -43,35 +41,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Cifrado César
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_25_b25_cifrado_cesar(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

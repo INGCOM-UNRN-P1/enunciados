@@ -20,37 +20,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__insercion_al_inicio
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Inserción al Inicio
-tests_funciones:
-- nombre: test_proc__insercion_al_inicio_positivo
-  funcion: proc__insercion_al_inicio
-  codigo: 'int res = proc__insercion_al_inicio(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__insercion_al_inicio_cero
-  funcion: proc__insercion_al_inicio
-  codigo: 'int res = proc__insercion_al_inicio(0);
-
-    assert(res == 0);'
-- nombre: test_proc__insercion_al_inicio_negativo
-  funcion: proc__insercion_al_inicio
-  codigo: 'int res = proc__insercion_al_inicio(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__insercion_al_inicio_valor_limite
-  funcion: proc__insercion_al_inicio
-  codigo: 'int res = proc__insercion_al_inicio(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__insercion_al_inicio_valor_unitario
-  funcion: proc__insercion_al_inicio
-  codigo: 'int res = proc__insercion_al_inicio(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica
 subtema: arboles_binarios

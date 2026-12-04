@@ -17,37 +17,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_dsp_senal_14
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Modulación por Ancho de Pulso PWM Discreta
-tests_funciones:
-- nombre: test_ejecutar_dsp_senal_14_positivo
-  funcion: ejecutar_dsp_senal_14
-  codigo: 'int res = ejecutar_dsp_senal_14(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_dsp_senal_14_cero
-  funcion: ejecutar_dsp_senal_14
-  codigo: 'int res = ejecutar_dsp_senal_14(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_dsp_senal_14_negativo
-  funcion: ejecutar_dsp_senal_14
-  codigo: 'int res = ejecutar_dsp_senal_14(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_dsp_senal_14_valor_limite
-  funcion: ejecutar_dsp_senal_14
-  codigo: 'int res = ejecutar_dsp_senal_14(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_dsp_senal_14_valor_unitario
-  funcion: ejecutar_dsp_senal_14
-  codigo: 'int res = ejecutar_dsp_senal_14(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

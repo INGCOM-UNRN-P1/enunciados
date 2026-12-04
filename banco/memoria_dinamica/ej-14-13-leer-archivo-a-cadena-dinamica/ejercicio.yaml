@@ -19,37 +19,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: proc_vo_a_cadena_dinamica
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Leer Archivo a Cadena Dinámica
-tests_funciones:
-- nombre: test_proc_vo_a_cadena_dinamica_positivo
-  funcion: proc_vo_a_cadena_dinamica
-  codigo: 'int res = proc_vo_a_cadena_dinamica(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_vo_a_cadena_dinamica_cero
-  funcion: proc_vo_a_cadena_dinamica
-  codigo: 'int res = proc_vo_a_cadena_dinamica(0);
-
-    assert(res == 0);'
-- nombre: test_proc_vo_a_cadena_dinamica_negativo
-  funcion: proc_vo_a_cadena_dinamica
-  codigo: 'int res = proc_vo_a_cadena_dinamica(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_vo_a_cadena_dinamica_valor_limite
-  funcion: proc_vo_a_cadena_dinamica
-  codigo: 'int res = proc_vo_a_cadena_dinamica(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_vo_a_cadena_dinamica_valor_unitario
-  funcion: proc_vo_a_cadena_dinamica
-  codigo: 'int res = proc_vo_a_cadena_dinamica(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: gestion_heap

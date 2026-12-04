@@ -1,8 +1,6 @@
 Implementar una función que aloje memoria alineada a un límite específico (ej.
 64 bytes para optimización de caché):
 
-
-
 ```{code-block} c
 :linenos:
 void *malloc_alineado(size_t size, size_t alineacion)
@@ -16,35 +14,6 @@ void *malloc_alineado(size_t size, size_t alineacion)
     return ptr;
 }
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Alineación Manual
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_18_alineacion_manual(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

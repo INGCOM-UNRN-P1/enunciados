@@ -11,38 +11,6 @@ tags:
 - c11
 - inicial
 verificado: true
-funciones:
-- nombre: ejecutar_b1_rec_concepto_c_32
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Especificadores de Formato para Enteros
-    Sin Signo
-tests_funciones:
-- nombre: test_ejecutar_b1_rec_concepto_c_32_positivo
-  funcion: ejecutar_b1_rec_concepto_c_32
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_32(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_b1_rec_concepto_c_32_cero
-  funcion: ejecutar_b1_rec_concepto_c_32
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_32(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_b1_rec_concepto_c_32_negativo
-  funcion: ejecutar_b1_rec_concepto_c_32
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_32(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_b1_rec_concepto_c_32_valor_limite
-  funcion: ejecutar_b1_rec_concepto_c_32
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_32(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_b1_rec_concepto_c_32_valor_unitario
-  funcion: ejecutar_b1_rec_concepto_c_32
-  codigo: 'int res = ejecutar_b1_rec_concepto_c_32(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 1
 modulo: Fundamentos y Estructuras de Control

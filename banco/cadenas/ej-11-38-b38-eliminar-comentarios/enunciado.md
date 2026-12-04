@@ -3,8 +3,6 @@ Crear una función que reciba una cadena (que puede representar una o más líne
 de código) y elimine los comentarios de estilo C (`//...` hasta el final de la
 línea y `/*...*/` incluyendo el contenido).
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Máquina de Estados:** Este problema se resuelve mejor con una máquina de
@@ -44,35 +42,6 @@ FIN FUNCION
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Eliminar comentarios
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_eliminar_comentarios(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

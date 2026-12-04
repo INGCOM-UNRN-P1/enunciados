@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc__14_15_strdup_propio
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de strdup Propio
-tests_funciones:
-- nombre: test_proc__14_15_strdup_propio_positivo
-  funcion: proc__14_15_strdup_propio
-  codigo: 'int res = proc__14_15_strdup_propio(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc__14_15_strdup_propio_cero
-  funcion: proc__14_15_strdup_propio
-  codigo: 'int res = proc__14_15_strdup_propio(0);
-
-    assert(res == 0);'
-- nombre: test_proc__14_15_strdup_propio_negativo
-  funcion: proc__14_15_strdup_propio
-  codigo: 'int res = proc__14_15_strdup_propio(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc__14_15_strdup_propio_valor_limite
-  funcion: proc__14_15_strdup_propio
-  codigo: 'int res = proc__14_15_strdup_propio(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc__14_15_strdup_propio_valor_unitario
-  funcion: proc__14_15_strdup_propio
-  codigo: 'int res = proc__14_15_strdup_propio(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: gestion_heap

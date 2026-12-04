@@ -2,41 +2,10 @@ Implementar funciones para crear y liberar una matriz contigua en memoria,
 reservando un único bloque para todos los datos y configurando el array de
 punteros a filas.
 
-
-
 ``` c
 int **crear_matriz_contigua(size_t filas, size_t columnas);
 void liberar_matriz_contigua(int ***ptr_matriz);
 ```
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Matriz de Bloque Único (Contigua)
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_bloque_unico_contigu(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

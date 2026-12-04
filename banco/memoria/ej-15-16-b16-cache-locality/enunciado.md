@@ -1,7 +1,5 @@
 Comparar el rendimiento de acceso secuencial vs. aleatorio en un arreglo grande:
 
-
-
 ```{code-block} c
 :linenos:
 #define SIZE (100 * 1024 * 1024) // 100M enteros
@@ -32,35 +30,6 @@ int main()
 
 **Observación esperada:** El acceso secuencial será significativamente más
 rápido debido a mejor locality y uso del caché.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Cache Locality
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_6_b16_cache_locality(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

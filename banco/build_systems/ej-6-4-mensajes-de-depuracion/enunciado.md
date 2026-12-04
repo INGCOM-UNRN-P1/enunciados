@@ -1,11 +1,9 @@
 **Tarea**: Modificá tu proyecto para incluir mensajes de depuración que solo se
 impriman cuando se compile en "modo debug".
 
-
 Compilá un programa simple desde línea de comandos.
 
 **Orientación:**
-
 
 ``` bash
 gcc -o programa programa.c
@@ -20,7 +18,6 @@ Compilá con warnings completos y corregí los problemas.
 
 **Orientación:**
 
-
 ``` bash
 gcc -Wall -Wextra -std=c99 -pedantic programa.c -o programa
 ```
@@ -34,7 +31,6 @@ gcc -Wall -Wextra -std=c99 -pedantic programa.c -o programa
 Separáun programa en main.c y funciones.c.
 
 **funciones.h:**
-
 
 ``` c
 #ifndef FUNCIONES_H
@@ -75,7 +71,6 @@ Explicá por qué se necesitan include guards y implementalos.
 
 **Orientación:**
 
-
 ``` c
 #ifndef MI_HEADER_H
 #define MI_HEADER_H
@@ -90,7 +85,6 @@ Explicá por qué se necesitan include guards y implementalos.
 Creá Makefile para compilar proyecto de ejercicio 3.
 
 **Makefile:**
-
 
 ```{code-block} makefile
 :linenos:
@@ -123,7 +117,6 @@ Creá biblioteca con funciones matemáticas: factorial, potencia, fibonacci.
 
 **Estructura:**
 
-
 ```
 proyecto/
 ├── matematica.h
@@ -143,7 +136,6 @@ Compilá con diferentes niveles de optimización y medí diferencia.
 
 **Orientación:**
 
-
 ``` bash
 gcc -O0 programa.c -o prog_O0  # Sin optimización
 gcc -O1 programa.c -o prog_O1  # Básica
@@ -160,7 +152,6 @@ gcc -O3 programa.c -o prog_O3  # Agresiva
 Usá directivas de preprocesador para debug opcional.
 
 **Orientación:**
-
 
 ``` c
 #ifdef DEBUG
@@ -179,7 +170,6 @@ gcc programa.c -o programa           # Sin debug
 Creá módulo `utils` con funciones de uso general: intercambio, mínimo, máximo.
 
 **Estructura:**
-
 
 ```{code-block} c
 :linenos:
@@ -203,7 +193,6 @@ int maximo(int a, int b);
 Mejorá Makefile usando variables y patrones.
 
 **Makefile:**
-
 
 ```{code-block} makefile
 :linenos:
@@ -234,7 +223,6 @@ Generá dependencias automáticamente con gcc.
 
 **Orientación:**
 
-
 ``` makefile
 DEPS = $(OBJS:.o=.d)
 
@@ -251,7 +239,6 @@ DEPS = $(OBJS:.o=.d)
 Creá biblioteca estática (.a) y usala en programa.
 
 **Orientación:**
-
 
 ```{code-block} bash
 :linenos:
@@ -272,7 +259,6 @@ Creá biblioteca compartida (.so) y usala.
 
 **Orientación:**
 
-
 ```{code-block} bash
 :linenos:
 gcc -fPIC -c modulo.c
@@ -291,7 +277,6 @@ export LD_LIBRARY_PATH=.:$LD_LIBRARY_PATH
 Organizá proyecto en directorios: src/, include/, obj/, bin/.
 
 **Estructura:**
-
 
 ```
 proyecto/
@@ -335,7 +320,6 @@ Agregá targets útiles: run, test, install, uninstall.
 
 **Makefile:**
 
-
 ```{code-block} makefile
 :linenos:
 run: $(TARGET)
@@ -360,7 +344,6 @@ Makefile con modo debug y release.
 
 **Makefile:**
 
-
 ```{code-block} makefile
 :linenos:
 MODE ?= release
@@ -376,7 +359,6 @@ endif
 all: $(TARGET)
 	@echo "Compiled in $(MODE) mode"
 
-
 ```
 
 ---
@@ -384,7 +366,6 @@ all: $(TARGET)
 Integrá herramientas de análisis en Makefile.
 
 **Makefile:**
-
 
 ```{code-block} makefile
 :linenos:
@@ -406,7 +387,6 @@ valgrind: $(TARGET)
 Configurá cross-compilation para diferentes arquitecturas.
 
 **Makefile:**
-
 
 ```{code-block} makefile
 :linenos:
@@ -431,7 +411,6 @@ native: $(TARGET)
 Proyecto completo con múltiples bibliotecas y tests.
 
 **Estructura:**
-
 
 ```
 proyecto/
@@ -461,7 +440,6 @@ proyecto/
 Convertí proyecto a usar CMake en lugar de Makefile.
 
 **CMakeLists.txt:**
-
 
 ```{code-block} cmake
 :linenos:
@@ -497,7 +475,6 @@ make
 
 ---
 
-
 :::{tip} Proceso de Compilación
 
 **Etapas:**
@@ -520,7 +497,6 @@ make
 - `-l`: Enlazar con biblioteca
 
 :::
-
 
 :::{warning} Errores Comunes
 
@@ -584,43 +560,14 @@ make
 
 :::
 
-
 Estas consignas cubren compilación desde comandos básicos hasta proyectos
 complejos multi-archivo con automatización profesional.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Mensajes de depuración
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_nsajes_de_depuracion(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.
 2. **Casos vacíos o neutros:** Contemplar adecuadamente entradas con longitud cero o valores neutros según corresponda.
+
 ### 🎯 Criterios de Aceptación
 
 - [ ] El código compila limpiamente bajo estándar C11 sin warnings con flags estrictos (`-Wall -Wextra -Werror`).

@@ -52,8 +52,6 @@ Determiná si un número entero es par o impar.
 - Si `numero % 2 == 0`, es par
 - Considerá números negativos (funcionan igual)
 
-
-
 ---
 
 Leé tres números y determiná cuál es el mayor.
@@ -62,8 +60,6 @@ Leé tres números y determiná cuál es el mayor.
 - Usá `if-else` anidados o encadenados
 - Compará primero dos números, luego el mayor con el tercero
 - Considerá el caso de números iguales
-
-
 
 ---
 
@@ -77,8 +73,6 @@ Determiná si un año es bisiesto.
 **Orientación:**
 - Usá operadores lógicos `&&` y `||`
 - Condición: `(año % 4 == 0 && año % 100 != 0) || (año % 400 == 0)`
-
-
 
 ---
 
@@ -96,14 +90,11 @@ Convertí una calificación numérica (0-100) a letra (A, B, C, D, F).
 - Verificá que la calificación esté en rango 0-100
 - Opcionalmente, usá `switch` dividiendo por 10
 
-
-
 ---
 
 Implementá una calculadora que muestre un menú y ejecute la operación elegida.
 
 **Menú:**
-
 
 ```
 1. Sumar
@@ -129,8 +120,6 @@ Dados tres lados, determiná si forman un triángulo válido y qué tipo es
 - Isósceles: dos lados iguales
 - Escaleno: todos diferentes
 
-
-
 ---
 
 Dado un número de mes (1-12), mostrá su nombre y cantidad de días.
@@ -140,8 +129,6 @@ Dado un número de mes (1-12), mostrá su nombre y cantidad de días.
 - Considerá febrero con 28 días (ignorar bisiesto por ahora)
 - Manejá entradas inválidas (fuera de 1-12)
 
-
-
 ---
 
 Dados día y mes de nacimiento, determiná el signo zodiacal.
@@ -150,8 +137,6 @@ Dados día y mes de nacimiento, determiná el signo zodiacal.
 - Usá múltiples condiciones sobre mes y día
 - Ejemplo: Aries es del 21/03 al 19/04
 - Validá fechas (día válido para cada mes)
-
-
 
 ---
 
@@ -163,8 +148,6 @@ Leé tres números y mostralos ordenados de menor a mayor.
 - Podés usar variables temporales
 - Alternativa: usar comparaciones múltiples sin intercambio
 
-
-
 ---
 
 Leé un carácter y determiná si es vocal, consonante, dígito u otro símbolo.
@@ -174,8 +157,6 @@ Leé un carácter y determiná si es vocal, consonante, dígito u otro símbolo.
 - Verificá si es letra con `isalpha()` de `<ctype.h>`
 - Verificá si es dígito con `isdigit()`
 - Considerá mayúsculas y minúsculas
-
-
 
 ---
 
@@ -189,8 +170,6 @@ Resolvé ecuaciones de la forma ax + b = 0.
 **Orientación:**
 - Manejá los tres casos con `if-else`
 - Mostrá mensajes descriptivos para cada caso
-
-
 
 ---
 
@@ -209,8 +188,6 @@ Calculá el IMC y clasificá según la categoría.
 - Usá `if-else if` para clasificar
 - Validá que altura > 0
 
-
-
 ---
 
 Convertí entre diferentes sistemas de calificación: numérica (0-10), letra
@@ -221,8 +198,6 @@ Convertí entre diferentes sistemas de calificación: numérica (0-10), letra
 - Implementá funciones de mapeo para cada conversión
 - Validá rangos de entrada
 
-
-
 ---
 
 Dadas dos fechas (día, mes, año), determiná cuál es anterior.
@@ -231,8 +206,6 @@ Dadas dos fechas (día, mes, año), determiná cuál es anterior.
 - Compará primero años, luego meses, finalmente días
 - Validá que ambas fechas sean válidas
 - Considerá años bisiestos para febrero
-
-
 
 ---
 
@@ -249,8 +222,6 @@ Calculá impuesto a las ganancias según tramos.
 - No apliques tasa mayor al monto total, solo al excedente
 - Mostrá salario neto (bruto - impuesto)
 
-
-
 ---
 
 Implementá el algoritmo de Luhn para validar números de tarjeta.
@@ -266,8 +237,6 @@ Implementá el algoritmo de Luhn para validar números de tarjeta.
 - Usá división y módulo para extraer dígitos
 - Implementá sin arrays (solo con variables)
 
-
-
 ---
 
 El programa elige un número aleatorio entre 1 y 100. El usuario adivina y recibe
@@ -279,8 +248,6 @@ pistas ("muy alto", "muy bajo").
 - Contá intentos
 - Usá lazo `while` hasta acertar o límite de intentos
 
-
-
 ---
 
 Convertí un número decimal (1-3999) a números romanos.
@@ -291,8 +258,6 @@ Convertí un número decimal (1-3999) a números romanos.
 - Procesá de mayor a menor: miles, cientos, decenas, unidades
 - Manejá casos especiales: 4 (IV), 9 (IX), 40 (XL), 90 (XC), etc.
 - Usá múltiples `if` o `switch` por cada orden de magnitud
-
-
 
 ---
 
@@ -309,14 +274,11 @@ Realizá operaciones con tiempos en formato HH:MM:SS (sumar, restar, comparar).
 - Manejá acarreo (60 segundos = 1 minuto, etc.)
 - Validá formato de entrada
 
-
-
 ---
 
 Implementá un sistema de menús con submenús.
 
 **Estructura:**
-
 
 ```
 MENÚ PRINCIPAL
@@ -361,39 +323,11 @@ MENÚ PRINCIPAL
 Estas consignas cubren estructuras de control, toma de decisiones, validación de
 datos y lógica condicional compleja.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Formateo de entrada y salida
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__de_entrada_y_salida(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Valor positivo
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Valor cero o negativo
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.
 2. **Casos vacíos o neutros:** Contemplar adecuadamente entradas con longitud cero o valores neutros según corresponda.
+
 ### 🎯 Criterios de Aceptación
 
 - [ ] El código compila limpiamente bajo estándar C11 sin warnings con flags estrictos (`-Wall -Wextra -Werror`).

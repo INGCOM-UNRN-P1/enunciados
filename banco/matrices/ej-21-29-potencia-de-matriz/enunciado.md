@@ -1,41 +1,10 @@
 Calcular $A^n$ para una matriz cuadrada $A$ y un exponente entero $n$.
 
-
-
 ``` c
 double **potencia_matriz(double **matriz, int tam, int exponente);
 ```
 
 **Optimización:** Usar exponenciación rápida para $O(\log n)$ multiplicaciones.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Potencia de matriz
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_9_potencia_de_matriz(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

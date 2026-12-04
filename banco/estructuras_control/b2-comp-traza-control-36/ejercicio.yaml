@@ -13,37 +13,6 @@ tags:
 - dep:lazos
 - inicial
 verificado: true
-funciones:
-- nombre: proc_omp_traza_control_36
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Trazabilidad de Máscaras de Bits en Registros
-tests_funciones:
-- nombre: test_proc_omp_traza_control_36_positivo
-  funcion: proc_omp_traza_control_36
-  codigo: 'int res = proc_omp_traza_control_36(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_omp_traza_control_36_cero
-  funcion: proc_omp_traza_control_36
-  codigo: 'int res = proc_omp_traza_control_36(0);
-
-    assert(res == 0);'
-- nombre: test_proc_omp_traza_control_36_negativo
-  funcion: proc_omp_traza_control_36
-  codigo: 'int res = proc_omp_traza_control_36(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_omp_traza_control_36_valor_limite
-  funcion: proc_omp_traza_control_36
-  codigo: 'int res = proc_omp_traza_control_36(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_omp_traza_control_36_valor_unitario
-  funcion: proc_omp_traza_control_36
-  codigo: 'int res = proc_omp_traza_control_36(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 1
 modulo: Fundamentos y Estructuras de Control

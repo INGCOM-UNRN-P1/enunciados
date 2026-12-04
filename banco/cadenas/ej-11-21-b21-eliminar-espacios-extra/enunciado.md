@@ -3,8 +3,6 @@ Crear una función que elimine los espacios en blanco redundantes de una cadena:
 espacios al principio, al final y múltiples espacios entre palabras, dejando
 solo un espacio entre cada palabra.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Proceso (in-place con dos punteros):**
@@ -46,35 +44,6 @@ FIN PROCEDIMIENTO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Eliminar espacios extra
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_minar_espacios_extra(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

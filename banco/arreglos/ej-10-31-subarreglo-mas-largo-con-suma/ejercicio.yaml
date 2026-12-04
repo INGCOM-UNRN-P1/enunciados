@@ -26,37 +26,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_o_mas_largo_con_suma
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Subarreglo más largo con suma cero
-tests_funciones:
-- nombre: test_proc_o_mas_largo_con_suma_positivo
-  funcion: proc_o_mas_largo_con_suma
-  codigo: 'int res = proc_o_mas_largo_con_suma(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_o_mas_largo_con_suma_cero
-  funcion: proc_o_mas_largo_con_suma
-  codigo: 'int res = proc_o_mas_largo_con_suma(0);
-
-    assert(res == 0);'
-- nombre: test_proc_o_mas_largo_con_suma_negativo
-  funcion: proc_o_mas_largo_con_suma
-  codigo: 'int res = proc_o_mas_largo_con_suma(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_o_mas_largo_con_suma_valor_limite
-  funcion: proc_o_mas_largo_con_suma
-  codigo: 'int res = proc_o_mas_largo_con_suma(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_o_mas_largo_con_suma_valor_unitario
-  funcion: proc_o_mas_largo_con_suma
-  codigo: 'int res = proc_o_mas_largo_con_suma(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: vectores

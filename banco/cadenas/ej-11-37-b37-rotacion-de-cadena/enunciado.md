@@ -2,8 +2,6 @@
 Escribir una función que determine si una cadena `s2` es una rotación de otra
 cadena `s1`.
 
-
-
 :::{tip} Lógica y Consideraciones
 
 -   **Propiedad Clave:** `s2` es una rotación de `s1` si y solo si `s2` es una
@@ -35,35 +33,6 @@ INICIO
 ```
 
 :::
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Rotación de cadena
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_7_rotacion_de_cadena(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

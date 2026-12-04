@@ -1,8 +1,6 @@
 Implementar un pool de memoria básico que preasigne un bloque grande y
 distribuya bloques pequeños de tamaño fijo desde él.
 
-
-
 ```{code-block} c
 :linenos:
 typedef struct
@@ -20,35 +18,6 @@ void pool_destruir(pool_t *pool);
 ```
 
 **Ventaja:** Reduce la fragmentación y overhead de múltiples `malloc`/`free`.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Pool de Memoria Simple
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_ol_de_memoria_simple(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

@@ -1,8 +1,6 @@
 Escribir una función que asigne memoria para una estructura de estudiante con
 cursos:
 
-
-
 ```{code-block} c
 :linenos:
 typedef struct
@@ -17,35 +15,6 @@ typedef struct
 Si la asignación de `notas` falla después de haber asignado `nombre` y `cursos`,
 la función debe liberar `nombre` y `cursos` antes de retornar `NULL` para evitar
 fugas de memoria.
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Rollback Completo
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__5_rollback_completo(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 

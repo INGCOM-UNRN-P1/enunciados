@@ -1,6 +1,5 @@
 Analizar la complejidad de:
 
-
 ``` c
 int contador = 0;
 for (int i = n; i > 1; i /= 2)
@@ -10,8 +9,6 @@ for (int i = n; i > 1; i /= 2)
 ```
 
 Contá cuántas operaciones ejecuta este código:
-
-
 
 ``` c
 int suma = 0;
@@ -32,8 +29,6 @@ for (int i = 0; i < n; i++)
 ---
 
 ¿Cuál es la complejidad de este código?
-
-
 
 ``` c
 for (int i = 0; i < n; i++)
@@ -62,14 +57,11 @@ Compará la complejidad de buscar un elemento en:
 - **Binaria:** O(log n) - divide a la mitad en cada paso
 - Para n=1,000,000: lineal hace ~1M comparaciones, binaria ~20
 
-
-
 ---
 
 Determiná la complejidad de cada fragmento:
 
 **a)**
-
 
 ``` c
 int suma = 0;
@@ -110,7 +102,6 @@ while (i > 0)
 Analizá la complejidad de sumar todos los elementos de una matriz n×m.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -161,15 +152,12 @@ Compará complejidad de Fibonacci recursivo vs iterativo.
   ```
   - Complejidad: O(n) - lineal
 
-
-
 ---
 
 Implementá función para encontrar el máximo de un array y analizá su
 complejidad.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -193,7 +181,6 @@ int maximo(int arr[], int n)
 Compará dos formas de encontrar duplicados:
 
 **Método 1:** Comparar cada par
-
 
 ```{code-block} c
 :linenos:
@@ -237,7 +224,6 @@ Analizá complejidad del ordenamiento burbuja.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 void burbuja(int arr[], int n)
@@ -264,7 +250,6 @@ Analizá memoria usada por MergeSort.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 void merge_sort(int arr[], int l, int r)
@@ -287,7 +272,6 @@ void merge_sort(int arr[], int l, int r)
 Encontrá dos números en array que sumen un objetivo.
 
 **Método 1:** Fuerza bruta
-
 
 ```{code-block} c
 :linenos:
@@ -334,7 +318,6 @@ Compará verificar primos uno por uno vs Criba de Eratóstenes.
 
 **Método 1:** Verificar cada número
 
-
 ``` c
 // Para cada i de 2 a N:
 //   Si es_primo(i): contar
@@ -373,7 +356,6 @@ Analizá complejidad de LCS con programación dinámica.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 int lcs(char *X, char *Y, int m, int n)
@@ -404,7 +386,6 @@ Analizá complejidad de multiplicar dos matrices n×n.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 void multiplicar(int A[N][N], int B[N][N], int C[N][N])
@@ -432,7 +413,6 @@ Analizá complejidad de Torres de Hanoi.
 
 **Orientación:**
 
-
 ```{code-block} c
 :linenos:
 void hanoi(int n, char origen, char destino, char auxiliar)
@@ -459,7 +439,6 @@ void hanoi(int n, char origen, char destino, char auxiliar)
 Analizá costo amortizado de inserción en vector dinámico con duplicación.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -494,14 +473,11 @@ Compará complejidad de operaciones en diferentes estructuras:
 - Elegir estructura según operaciones más frecuentes
 - Trade-offs entre tiempo y espacio
 
-
-
 ---
 
 Analizá complejidad de soluciones al TSP.
 
 **Fuerza Bruta:**
-
 
 ``` c
 // Probar todas las permutaciones de ciudades
@@ -526,7 +502,6 @@ Analizá complejidad de soluciones al TSP.
 Compará estos dos códigos para sumar matriz:
 
 **Versión 1:**
-
 
 ``` c
 for (i = 0; i < N; i++)
@@ -554,7 +529,6 @@ for (j = 0; j < N; j++)
 Implementá framework para medir tiempos y validar análisis teórico.
 
 **Orientación:**
-
 
 ```{code-block} c
 :linenos:
@@ -664,39 +638,11 @@ for (i...)
 Estas consignas desarrollan capacidad de analizar y comparar algoritmos teórica
 y empíricamente, esencial para diseñar soluciones eficientes.
 
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Lazo con División
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc__8_lazo_con_division(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Valor positivo
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Valor cero o negativo
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
-
 ### ⚠️ Precondiciones y Casos Borde
 
 1. **Valores fuera de rango:** Verificar siempre que los datos de entrada cumplan con los rangos admisibles antes de operar.
 2. **Casos vacíos o neutros:** Contemplar adecuadamente entradas con longitud cero o valores neutros según corresponda.
+
 ### 🎯 Criterios de Aceptación
 
 - [ ] El código compila limpiamente bajo estándar C11 sin warnings con flags estrictos (`-Wall -Wextra -Werror`).

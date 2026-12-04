@@ -19,38 +19,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: ejecutar_skip_list_28
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Impresión Visual por Capas de la Estructura
-    Skip List
-tests_funciones:
-- nombre: test_ejecutar_skip_list_28_positivo
-  funcion: ejecutar_skip_list_28
-  codigo: 'int res = ejecutar_skip_list_28(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_skip_list_28_cero
-  funcion: ejecutar_skip_list_28
-  codigo: 'int res = ejecutar_skip_list_28(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_skip_list_28_negativo
-  funcion: ejecutar_skip_list_28
-  codigo: 'int res = ejecutar_skip_list_28(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_skip_list_28_valor_limite
-  funcion: ejecutar_skip_list_28
-  codigo: 'int res = ejecutar_skip_list_28(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_skip_list_28_valor_unitario
-  funcion: ejecutar_skip_list_28
-  codigo: 'int res = ejecutar_skip_list_28(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

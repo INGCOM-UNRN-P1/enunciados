@@ -17,38 +17,6 @@ tags:
 - c11
 - avanzada
 verificado: true
-funciones:
-- nombre: ejecutar_dsp_senal_29
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Detector de Envolvente por Rectificación
-    y Filtro RC
-tests_funciones:
-- nombre: test_ejecutar_dsp_senal_29_positivo
-  funcion: ejecutar_dsp_senal_29
-  codigo: 'int res = ejecutar_dsp_senal_29(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_dsp_senal_29_cero
-  funcion: ejecutar_dsp_senal_29
-  codigo: 'int res = ejecutar_dsp_senal_29(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_dsp_senal_29_negativo
-  funcion: ejecutar_dsp_senal_29
-  codigo: 'int res = ejecutar_dsp_senal_29(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_dsp_senal_29_valor_limite
-  funcion: ejecutar_dsp_senal_29
-  codigo: 'int res = ejecutar_dsp_senal_29(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_dsp_senal_29_valor_unitario
-  funcion: ejecutar_dsp_senal_29
-  codigo: 'int res = ejecutar_dsp_senal_29(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 4
 modulo: Tipos Abstractos y Algorítmica

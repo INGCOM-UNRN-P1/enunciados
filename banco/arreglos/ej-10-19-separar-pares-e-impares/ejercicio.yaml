@@ -24,37 +24,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_arar_pares_e_impares
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Separar pares e impares
-tests_funciones:
-- nombre: test_proc_arar_pares_e_impares_positivo
-  funcion: proc_arar_pares_e_impares
-  codigo: 'int res = proc_arar_pares_e_impares(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_arar_pares_e_impares_cero
-  funcion: proc_arar_pares_e_impares
-  codigo: 'int res = proc_arar_pares_e_impares(0);
-
-    assert(res == 0);'
-- nombre: test_proc_arar_pares_e_impares_negativo
-  funcion: proc_arar_pares_e_impares
-  codigo: 'int res = proc_arar_pares_e_impares(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_arar_pares_e_impares_valor_limite
-  funcion: proc_arar_pares_e_impares
-  codigo: 'int res = proc_arar_pares_e_impares(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_arar_pares_e_impares_valor_unitario
-  funcion: proc_arar_pares_e_impares
-  codigo: 'int res = proc_arar_pares_e_impares(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 2
 modulo: Tipos Compuestos y Direccionamiento
 subtema: pares

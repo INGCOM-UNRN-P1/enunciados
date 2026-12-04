@@ -17,38 +17,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: ejecutar_net_sock_22
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Multiplexación de Canales sobre un Único
-    Socket TCP
-tests_funciones:
-- nombre: test_ejecutar_net_sock_22_positivo
-  funcion: ejecutar_net_sock_22
-  codigo: 'int res = ejecutar_net_sock_22(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_ejecutar_net_sock_22_cero
-  funcion: ejecutar_net_sock_22
-  codigo: 'int res = ejecutar_net_sock_22(0);
-
-    assert(res == 0);'
-- nombre: test_ejecutar_net_sock_22_negativo
-  funcion: ejecutar_net_sock_22
-  codigo: 'int res = ejecutar_net_sock_22(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_ejecutar_net_sock_22_valor_limite
-  funcion: ejecutar_net_sock_22
-  codigo: 'int res = ejecutar_net_sock_22(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_ejecutar_net_sock_22_valor_unitario
-  funcion: ejecutar_net_sock_22
-  codigo: 'int res = ejecutar_net_sock_22(1);
-
-    assert(res >= 0 || res == 2);'
 publicar: true
 unidad: 5
 modulo: Ingeniería de Software y Calidad en C

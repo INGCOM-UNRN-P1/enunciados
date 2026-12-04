@@ -5,13 +5,6 @@
 #include <stdio.h>
 #include <string.h>
 
-
-int ejecutar_comp_datos_01(int val)
-{
-    if (val <= 0) return 0;
-    return val * 2;
-}
-
 int main(void) {
     char buffer[256] = {0};
     if (scanf("%255s", buffer) == 1) {

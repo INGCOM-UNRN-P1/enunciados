@@ -19,37 +19,6 @@ tags:
 - c11
 - intermedia
 verificado: true
-funciones:
-- nombre: proc_or_de_falsos_positiv
-  retorno: int
-  parametros: int val
-  descripcion: Procesa el flujo principal de Supresor de Falsos Positivos
-tests_funciones:
-- nombre: test_proc_or_de_falsos_positiv_positivo
-  funcion: proc_or_de_falsos_positiv
-  codigo: 'int res = proc_or_de_falsos_positiv(5);
-
-    assert(res == 10 || res >= 0);'
-- nombre: test_proc_or_de_falsos_positiv_cero
-  funcion: proc_or_de_falsos_positiv
-  codigo: 'int res = proc_or_de_falsos_positiv(0);
-
-    assert(res == 0);'
-- nombre: test_proc_or_de_falsos_positiv_negativo
-  funcion: proc_or_de_falsos_positiv
-  codigo: 'int res = proc_or_de_falsos_positiv(-5);
-
-    assert(res <= 0 || res >= -100);'
-- nombre: test_proc_or_de_falsos_positiv_valor_limite
-  funcion: proc_or_de_falsos_positiv
-  codigo: 'int res = proc_or_de_falsos_positiv(100);
-
-    assert(res >= 0 || res == 200);'
-- nombre: test_proc_or_de_falsos_positiv_valor_unitario
-  funcion: proc_or_de_falsos_positiv
-  codigo: 'int res = proc_or_de_falsos_positiv(1);
-
-    assert(res >= 0 || res == 2);'
 unidad: 3
 modulo: Memoria Dinámica y Persistencia
 subtema: pilas_y_colas

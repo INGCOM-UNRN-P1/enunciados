@@ -1,8 +1,6 @@
 Implementar el cálculo de la inversa de una matriz usando el método de
 Gauss-Jordan.
 
-
-
 ``` c
 double **matriz_inversa(double **matriz, int n, bool *invertible);
 ```
@@ -12,35 +10,6 @@ double **matriz_inversa(double **matriz, int n, bool *invertible);
 2. Aplicar eliminación Gauss-Jordan
 3. Si se obtiene $[I | A^{-1}]$, retornar $A^{-1}$
 4. Si no es posible, la matriz no es invertible
-
-### 📋 Contrato de las Funciones
-
-```c
-/*
- * Procesa el flujo principal de Matriz inversa
- * Precondiciones: val representa el parámetro de entrada del flujo.
- * Postcondiciones: Retorna el resultado correspondiente o 0 si val <= 0.
- */
-int proc_21_28_matriz_inversa(int val);
-
-```
-
-### 🧪 Ejemplos de Ejecución
-
-::::{tab-set}
-:::{tab-item} Entrada con valor 5
-```text
-Entrada: 5
-Salida / Retorno: 10
-```
-:::
-:::{tab-item} Entrada con valor 0
-```text
-Entrada: 0
-Salida / Retorno: 0
-```
-:::
-::::
 
 ### ⚠️ Precondiciones y Casos Borde
 
